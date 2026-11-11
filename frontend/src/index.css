@@ -1,0 +1,167 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 33% 97%;
+    --foreground: 215 45% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 45% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 45% 18%;
+
+    --primary: 217 91% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 30% 94%;
+    --secondary-foreground: 215 45% 18%;
+
+    --muted: 210 30% 94%;
+    --muted-foreground: 215 18% 47%;
+
+    --accent: 186 72% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 152 60% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 40 90% 40%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 25% 90%;
+    --input: 214 25% 88%;
+    --ring: 217 91% 45%;
+
+    /* Imported research viewer: fixed annotation roles, isolated from other pages. */
+    --live-case-cej: 50 100% 50%;
+    --live-case-apex: 111 100% 54%;
+    --live-case-crest: 0 100% 56%;
+    --live-case-box: 199 96% 74%;
+    --live-case-canvas: 0 0% 0%;
+    --live-case-corrected-outline: 0 0% 100%;
+    --live-case-point-outline: 0 0% 7%;
+
+    --radius: 0.625rem;
+
+    /* Pastel stat-card tints */
+    --stat-blue: 214 95% 93%;
+    --stat-blue-strong: 217 91% 50%;
+    --stat-amber: 45 96% 90%;
+    --stat-amber-strong: 38 92% 42%;
+    --stat-green: 152 60% 91%;
+    --stat-green-strong: 152 60% 34%;
+    --stat-violet: 262 83% 95%;
+    --stat-violet-strong: 262 70% 55%;
+
+    /* Dashboard navigation cards: fixed tints for the two homepage cards only. */
+    --nav-analysis-bg: 45.8 100% 92.5%; /* #FFF6D9 pastel yellow card */
+    --nav-analysis-tile: 44.8 100% 82.9%; /* #FFE9A8 icon background */
+    --nav-analysis-accent: 39.7 100% 29%; /* #946200 link, accent rule, focus ring */
+    --nav-analysis-icon: 41.8 100% 32.9%; /* #A87500 icon glyph */
+    --nav-analysis-heading: 214 70% 27%; /* #153E75 (unchanged) */
+    --nav-analysis-body: 215 30% 32%; /* AA on --nav-analysis-bg (7.9:1) */
+    --nav-analysis-border: 45.2 68.2% 79%; /* #EEDCA5 card border */
+    --nav-analysis-ring: 39.7 100% 29%;
+    --nav-history-bg: 154 51% 92%; /* #E0F5EC */
+    --nav-history-tile: 154.1 48.9% 82.4%; /* #BCE8D5 */
+    --nav-history-accent: 160.4 75.4% 27.1%; /* #117957 */
+    --nav-history-heading: 161.4 61.7% 22.5%; /* #165D47 */
+    --nav-history-body: 160 35% 25%; /* AA on --nav-history-bg (7.3:1) */
+    --nav-history-border: 154 45% 78%;
+    --nav-history-ring: 160.4 75.4% 27.1%;
+
+
+    /* Dark navy sidebar */
+    --sidebar-background: 217 60% 16%;
+    --sidebar-foreground: 210 40% 92%;
+    --sidebar-primary: 210 80% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 216 50% 24%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 216 45% 22%;
+    --sidebar-ring: 210 80% 55%;
+
+    --shadow-card: 0 1px 2px hsl(215 45% 18% / 0.05), 0 4px 16px -4px hsl(215 45% 18% / 0.06);
+    --gradient-hero: linear-gradient(100deg, hsl(217 60% 16%) 0%, hsl(216 55% 24% / 0.92) 45%, hsl(216 50% 28% / 0.55) 100%);
+
+    /* Sky-blue hero banner */
+    --hero-light-background: 199 90% 62%;
+    --hero-light-foreground: 215 45% 18%;
+    --gradient-hero-light: linear-gradient(100deg, hsl(199 90% 62% / 0.98) 0%, hsl(199 90% 62% / 0.82) 45%, hsl(199 90% 62% / 0.0) 100%);
+  }
+
+  .dark {
+    --background: 215 35% 10%;
+    --foreground: 210 30% 95%;
+
+    --card: 215 35% 14%;
+    --card-foreground: 210 30% 95%;
+
+    --popover: 215 35% 14%;
+    --popover-foreground: 210 30% 95%;
+
+    --primary: 210 80% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 30% 20%;
+    --secondary-foreground: 210 30% 95%;
+
+    --muted: 215 30% 20%;
+    --muted-foreground: 215 18% 65%;
+
+    --accent: 186 72% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 152 55% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 40 90% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 45%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 28% 22%;
+    --input: 215 28% 22%;
+    --ring: 210 80% 55%;
+
+    --sidebar-background: 217 60% 12%;
+    --sidebar-foreground: 210 40% 92%;
+    --sidebar-primary: 210 80% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 216 50% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 216 45% 20%;
+    --sidebar-ring: 210 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  .live-case-canvas {
+    background-color: hsl(var(--live-case-canvas));
+  }
+}
+
+
+
+
+
+

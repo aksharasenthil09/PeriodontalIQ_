@@ -1,0 +1,34 @@
+import { useState } from "react";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Checkbox } from "@/components/ui/checkbox";
+import { model1Confidence } from "@/lib/liveConfidence";
+import { filterActivity, type SessionActivityEvent } from "@/lib/liveReviewActivity";
+import { liveProvenance } from "@/lib/liveExplainability";
+import { associationFor, type ReviewSideSelections } from "@/lib/liveLandmarkAssociations";
+import type { EditorState, LiveLandmark } from "@/lib/liveLandmarkEditor";
+import { sessionReviewLabel, type SessionReview } from "@/lib/liveDentistReview";
+type Props = { caseId: string; selected: string | null; teeth: Array<{ toothId: string; confidence: number }>; original: LiveLandmark[]; current: LiveLandmark[]; editor: EditorState; selections: ReviewSideSelections; review: SessionReview; events: SessionActivityEvent[]; masksVisible: boolean; hiddenMasks: string[] };
+export function LiveExplainabilityPanel(props: Props) {
+  const [toothOnly, setToothOnly] = useState(true);
+  const tooth = props.teeth.find(tooth => tooth.toothId === props.selected);
+  const events = filterActivity(props.events, toothOnly ? props.selected : null);
+  const provenance = liveProvenance(null, props.caseId);
+  function points(kind: "cej" | "apex" | "crest", original: boolean) {
+    const items = (original ? props.original : props.current).filter(point => point.kind === kind && point.toothId === props.selected);
+    return <ul className="space-y-2 text-xs">{items.map(point => {
+      const added = !!props.editor.added[point.id];
+      const association = original ? associationFor(point, false, props.selections) : props.editor.associations[point.id] ?? associationFor(point, added, props.selections);
+      return <li key={point.id} className="break-words"><strong>{point.id}</strong> · {point.x}, {point.y} px · {original ? "Original AI" : added ? "Dentist Added — No AI Confidence Score" : "Current review"}{original && props.editor.deleted.includes(point.id) ? " · Removed from current review" : ""}<br />Tooth {association.toothId} · Root {association.rootId ?? "Unassigned"} · {association.imageSide ?? "Unassigned side"}<br />{!added && (kind === "crest" ? "Model 3 raw peak logit — not a probability: not supplied with a validated association" : "Model 2 heatmap peak score — uncalibrated: not supplied with a validated association")}</li>;
+    })}{!items.length && <li className="text-muted-foreground">No supplied {kind === "crest" ? "bone-level" : kind.toUpperCase()} landmarks.</li>}</ul>;
+  }
+  return <section aria-label="AI Explainability" className="min-w-0 space-y-3 border-t pt-4">
+    <h2 className="font-semibold">AI Explainability{tooth ? ` · Tooth ${tooth.toothId}` : ""}</h2>
+    <p className="text-xs text-muted-foreground">Prediction provenance and human review, not the neural networks’ internal reasoning.</p>
+    <Tabs defaultValue="predictions"><TabsList className="grid h-auto w-full grid-cols-2 gap-1 sm:grid-cols-4"><TabsTrigger value="predictions">AI Predictions</TabsTrigger><TabsTrigger value="corrections">Dentist Corrections</TabsTrigger><TabsTrigger value="activity">Session Activity</TabsTrigger><TabsTrigger value="provenance">Provenance</TabsTrigger></TabsList>
+      <TabsContent value="predictions" className="space-y-3">{tooth ? <><div className="space-y-1 text-sm"><h3 className="font-medium">Model 1 — Tooth Detection and Segmentation</h3><p>Detected tooth {tooth.toothId} · Model 1 detection confidence: {model1Confidence(tooth.confidence)?.value ?? "Unavailable"}</p><p>Tooth-mask overlay: {props.masksVisible && !props.hiddenMasks.includes(tooth.toothId) ? "Shown in radiograph" : "Hidden"} · Dentist mask-review: {sessionReviewLabel(props.review.teeth[tooth.toothId]?.mask ?? "Not Reviewed")}</p></div><div className="space-y-2"><h3 className="text-sm font-medium">Model 2 — CEJ and Root-Apex Detection</h3>{points("cej", true)}{points("apex", true)}</div><div className="space-y-2"><h3 className="text-sm font-medium">Model 3 — Bone-Level Detection</h3>{points("crest", true)}</div><p className="text-xs">Dentist landmark-review: {sessionReviewLabel(props.review.teeth[tooth.toothId]?.landmarks ?? "Not Reviewed")}</p></> : <p className="text-sm text-muted-foreground">{props.teeth.length ? "Select a detected tooth." : "Predictions unavailable from the local Python service."}</p>}</TabsContent>
+      <TabsContent value="corrections" className="space-y-3">{tooth ? <><h3 className="text-sm font-medium">Current dentist review · CEJ and root-apex</h3>{points("cej", false)}{points("apex", false)}<h3 className="text-sm font-medium">Current dentist review · Bone level</h3>{points("crest", false)}<p className="text-xs">Landmark-review: {sessionReviewLabel(props.review.teeth[tooth.toothId]?.landmarks ?? "Not Reviewed")}</p><p className="text-xs">Removed original landmarks: {props.original.filter(point => point.toothId === tooth.toothId && props.editor.deleted.includes(point.id)).map(point => point.id).join(", ") || "None"}</p></> : <p className="text-sm text-muted-foreground">Select a detected tooth to view corrections.</p>}</TabsContent>
+      <TabsContent value="activity" className="space-y-3"><p className="text-sm font-medium">Current Session Activity — Not Permanently Saved</p><p className="text-xs text-muted-foreground">Not a validated clinical audit trail. Leaving or refreshing clears this log.</p><label className="flex items-center gap-2 text-xs"><Checkbox checked={toothOnly} disabled={!props.selected} onCheckedChange={value => setToothOnly(value === true)} />Selected tooth only · image-quality events appear under all teeth</label><ol className="max-h-80 space-y-3 overflow-auto text-xs">{events.map(event => <li key={event.sequence} className="border-b pb-2"><p className="font-medium">#{event.sequence} · {event.type}</p><p className="break-words text-muted-foreground">{event.timestamp} · Case {event.caseId}{event.toothId ? ` · Tooth ${event.toothId}` : ""}{event.landmarkId ? ` · ${event.landmarkId}` : ""}{event.affectedActionSequence ? ` · Undo action #${event.affectedActionSequence}` : ""}</p><p className="break-words">Previous: {JSON.stringify(event.previous ?? null)}<br />New: {JSON.stringify(event.next ?? null)}</p></li>)}</ol>{!events.length && <p className="text-sm text-muted-foreground">No activity recorded for this selection.</p>}</TabsContent>
+      <TabsContent value="provenance"><p className="text-sm text-muted-foreground">{provenance ? "Verified provenance available" : "Provenance pending backend integration"}</p><dl className="mt-3 grid gap-2 text-xs sm:grid-cols-2">{["Source review-draft ID", "Measurement revision", "Model provenance", "Validation status", "Report version"].map(label => <div key={label}><dt className="text-muted-foreground">{label}</dt><dd>Not supplied with verified provenance</dd></div>)}</dl></TabsContent>
+    </Tabs>
+  </section>;
+}

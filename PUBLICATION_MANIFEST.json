@@ -1,0 +1,1939 @@
+{
+  "status": "candidate_blocked_pending_manual_review",
+  "purpose": "Exact upload allowlist after the recorded publication blockers are resolved; never upload the whole working folder.",
+  "license": {
+    "identifier": "MIT",
+    "copyright": "2026 Akshara Senthil",
+    "scope": "Original PeriodontalIQ source code only"
+  },
+  "blockers": [
+    "Review standalone research disclaimers for all five PDFs; privacy review is complete.",
+    "Reconcile saved research-report revisions for reports 2, 4 and 5; this is separate from privacy clearance.",
+    "Approve other research/presentation asset redistribution and privacy.",
+    "Review the three existing hook dependency warnings without changing behavior.",
+    "Verify the actual remote's tracked files and history."
+  ],
+  "ready_source_files": [
+    ".gitignore",
+    "LICENSE",
+    "MANIFEST.in",
+    "PUBLICATION_MANIFEST.json",
+    "PUBLICATION_READINESS.md",
+    "PUBLICATION_SAFETY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "backend/Integration_v1/InferencePipeline/dentist_review_generator.py",
+    "backend/Integration_v1/InferencePipeline/model1_inference.py",
+    "backend/Integration_v1/InferencePipeline/model2_inference.py",
+    "backend/Integration_v1/InferencePipeline/model3_inference.py",
+    "backend/Integration_v1/InferencePipeline/run_pipeline.py",
+    "backend/Integration_v1/InferencePipeline/tooth_crops.py",
+    "backend/Integration_v1/InferencePipeline/xray_input.py",
+    "backend/Integration_v1/LocalAPI/approval_draft_guard.py",
+    "backend/Integration_v1/LocalAPI/approval_geometry_reconciliation.py",
+    "backend/Integration_v1/LocalAPI/approval_persistence.py",
+    "backend/Integration_v1/LocalAPI/approved_snapshot.py",
+    "backend/Integration_v1/LocalAPI/association_policy.py",
+    "backend/Integration_v1/LocalAPI/association_proposals.py",
+    "backend/Integration_v1/LocalAPI/frontend_bridge.py",
+    "backend/Integration_v1/LocalAPI/guarded_apex_filter.py",
+    "backend/Integration_v1/LocalAPI/landmark_draft_validation.py",
+    "backend/Integration_v1/LocalAPI/local_api.py",
+    "backend/Integration_v1/LocalAPI/review_audit.py",
+    "backend/Integration_v1/LocalAPI/reviewer_auth.py",
+    "backend/Integration_v1/MeasurementEngine/bone_loss_geometry.py",
+    "backend/Integration_v1/MeasurementEngine/case_measurements.py",
+    "backend/Integration_v1/MeasurementEngine/measurement_processor.py",
+    "backend/Integration_v1/MeasurementEngine/measurement_processor_minimax.py",
+    "backend/Integration_v1/MeasurementEngine/minimax_measurement.py",
+    "backend/Integration_v1/MeasurementEngine/review_approval.py",
+    "backend/patient_registry.py",
+    "backend/requirements.txt",
+    "backend/research_case_report.py",
+    "backend/windows_api.py",
+    "frontend/components.json",
+    "frontend/eslint.config.js",
+    "frontend/index.html",
+    "frontend/package-lock.json",
+    "frontend/package.json",
+    "frontend/postcss.config.js",
+    "frontend/src/App.css",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AppSidebar.tsx",
+    "frontend/src/components/EmptyCaseState.tsx",
+    "frontend/src/components/NavLink.tsx",
+    "frontend/src/components/RecentCasesTable.tsx",
+    "frontend/src/components/SummaryCard.tsx",
+    "frontend/src/components/patients/BoneLossResults.tsx",
+    "frontend/src/components/patients/PatientPageShell.tsx",
+    "frontend/src/components/patients/PatientReports.tsx",
+    "frontend/src/components/ui/accordion.tsx",
+    "frontend/src/components/ui/alert-dialog.tsx",
+    "frontend/src/components/ui/alert.tsx",
+    "frontend/src/components/ui/aspect-ratio.tsx",
+    "frontend/src/components/ui/avatar.tsx",
+    "frontend/src/components/ui/badge.tsx",
+    "frontend/src/components/ui/breadcrumb.tsx",
+    "frontend/src/components/ui/button-variants.ts",
+    "frontend/src/components/ui/button.tsx",
+    "frontend/src/components/ui/calendar.tsx",
+    "frontend/src/components/ui/card.tsx",
+    "frontend/src/components/ui/carousel.tsx",
+    "frontend/src/components/ui/chart.tsx",
+    "frontend/src/components/ui/checkbox.tsx",
+    "frontend/src/components/ui/collapsible.tsx",
+    "frontend/src/components/ui/command.tsx",
+    "frontend/src/components/ui/context-menu.tsx",
+    "frontend/src/components/ui/dialog.tsx",
+    "frontend/src/components/ui/drawer.tsx",
+    "frontend/src/components/ui/dropdown-menu.tsx",
+    "frontend/src/components/ui/form.tsx",
+    "frontend/src/components/ui/hover-card.tsx",
+    "frontend/src/components/ui/input-otp.tsx",
+    "frontend/src/components/ui/input.tsx",
+    "frontend/src/components/ui/label.tsx",
+    "frontend/src/components/ui/menubar.tsx",
+    "frontend/src/components/ui/navigation-menu.tsx",
+    "frontend/src/components/ui/pagination.tsx",
+    "frontend/src/components/ui/popover.tsx",
+    "frontend/src/components/ui/progress.tsx",
+    "frontend/src/components/ui/radio-group.tsx",
+    "frontend/src/components/ui/resizable.tsx",
+    "frontend/src/components/ui/scroll-area.tsx",
+    "frontend/src/components/ui/select.tsx",
+    "frontend/src/components/ui/separator.tsx",
+    "frontend/src/components/ui/sheet.tsx",
+    "frontend/src/components/ui/sidebar-context.ts",
+    "frontend/src/components/ui/sidebar.tsx",
+    "frontend/src/components/ui/skeleton.tsx",
+    "frontend/src/components/ui/slider.tsx",
+    "frontend/src/components/ui/sonner.tsx",
+    "frontend/src/components/ui/switch.tsx",
+    "frontend/src/components/ui/table.tsx",
+    "frontend/src/components/ui/tabs.tsx",
+    "frontend/src/components/ui/textarea.tsx",
+    "frontend/src/components/ui/toast.tsx",
+    "frontend/src/components/ui/toaster.tsx",
+    "frontend/src/components/ui/toggle-group.tsx",
+    "frontend/src/components/ui/toggle-variants.ts",
+    "frontend/src/components/ui/toggle.tsx",
+    "frontend/src/components/ui/tooltip.tsx",
+    "frontend/src/components/ui/use-toast.ts",
+    "frontend/src/components/workspace/AnalysisWorkflow.tsx",
+    "frontend/src/components/workspace/CaseHeader.tsx",
+    "frontend/src/components/workspace/CaseInformation.tsx",
+    "frontend/src/components/workspace/LiveApprovalPanel.tsx",
+    "frontend/src/components/workspace/LiveAssociationPanel.tsx",
+    "frontend/src/components/workspace/LiveConfidenceDetails.tsx",
+    "frontend/src/components/workspace/LiveDentistReviewPanel.tsx",
+    "frontend/src/components/workspace/LiveExplainabilityPanel.tsx",
+    "frontend/src/components/workspace/LiveFilteringSummary.tsx",
+    "frontend/src/components/workspace/LiveImagePreparation.tsx",
+    "frontend/src/components/workspace/LiveImageQualityPanel.tsx",
+    "frontend/src/components/workspace/LiveMeasurementDisplay.tsx",
+    "frontend/src/components/workspace/LiveReportManagement.tsx",
+    "frontend/src/components/workspace/RadiographViewer.tsx",
+    "frontend/src/components/workspace/ToothDetectionStage.tsx",
+    "frontend/src/components/workspace/WorkspaceActions.tsx",
+    "frontend/src/components/workspace/demo/DemoAnnotationStage.tsx",
+    "frontend/src/components/workspace/demo/DemoCaseSelector.tsx",
+    "frontend/src/components/workspace/demo/MeasurementStage.tsx",
+    "frontend/src/components/workspace/demo/ReportStage.tsx",
+    "frontend/src/components/workspace/demo/StepApprovalBar.tsx",
+    "frontend/src/components/workspace/imageReview/ImageQualityReview.tsx",
+    "frontend/src/components/workspace/imageReview/ImageReviewActions.tsx",
+    "frontend/src/components/workspace/imageReview/ImageViewerControls.tsx",
+    "frontend/src/components/workspace/imageReview/OrientationControl.tsx",
+    "frontend/src/components/workspace/imageReview/QualityChecklist.tsx",
+    "frontend/src/data/axisEstimate.ts",
+    "frontend/src/data/boneLoss.ts",
+    "frontend/src/data/caseStore.ts",
+    "frontend/src/data/demoResults.ts",
+    "frontend/src/data/mockCases.ts",
+    "frontend/src/data/reportSummary.ts",
+    "frontend/src/data/stepApproval.ts",
+    "frontend/src/hooks/use-mobile.tsx",
+    "frontend/src/hooks/use-toast.ts",
+    "frontend/src/hooks/useCases.ts",
+    "frontend/src/index.css",
+    "frontend/src/lib/boneLossResults.ts",
+    "frontend/src/lib/caseSearch.ts",
+    "frontend/src/lib/liveCaseNavigation.ts",
+    "frontend/src/lib/liveConfidence.ts",
+    "frontend/src/lib/liveDentistReview.ts",
+    "frontend/src/lib/liveDraftValidation.ts",
+    "frontend/src/lib/liveExplainability.ts",
+    "frontend/src/lib/liveImagePreparation.ts",
+    "frontend/src/lib/liveImageQuality.ts",
+    "frontend/src/lib/liveInference.ts",
+    "frontend/src/lib/liveLandmarkAssociations.ts",
+    "frontend/src/lib/liveLandmarkEditor.ts",
+    "frontend/src/lib/liveMeasurements.ts",
+    "frontend/src/lib/livePatients.ts",
+    "frontend/src/lib/liveReports.ts",
+    "frontend/src/lib/liveReviewActivity.ts",
+    "frontend/src/lib/liveRootGeometry.ts",
+    "frontend/src/lib/patientRecord.ts",
+    "frontend/src/lib/report/annotatedImage.ts",
+    "frontend/src/lib/report/buildPdf.ts",
+    "frontend/src/lib/report/patientReport.ts",
+    "frontend/src/lib/useLiveNavigationProtection.ts",
+    "frontend/src/lib/utils.ts",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/About.tsx",
+    "frontend/src/pages/CaseHistory.tsx",
+    "frontend/src/pages/CaseWorkspace.tsx",
+    "frontend/src/pages/DemoCases.tsx",
+    "frontend/src/pages/Index.tsx",
+    "frontend/src/pages/LiveCasePreview.tsx",
+    "frontend/src/pages/LiveCaseReport.tsx",
+    "frontend/src/pages/NewCase.tsx",
+    "frontend/src/pages/NotFound.tsx",
+    "frontend/src/pages/PatientDetail.tsx",
+    "frontend/src/pages/PatientSearch.tsx",
+    "frontend/src/pages/Settings.tsx",
+    "frontend/src/vite-env.d.ts",
+    "frontend/tailwind.config.ts",
+    "frontend/tsconfig.app.json",
+    "frontend/tsconfig.json",
+    "frontend/tsconfig.node.json",
+    "frontend/vite.config.ts",
+    "pyproject.toml",
+    "src/periodontaliq/__init__.py",
+    "src/periodontaliq/__main__.py",
+    "tests/test_research_checks.py",
+    "tools/check_source.py",
+    "tools/prepare_publication.py"
+  ],
+  "requires_further_approval": [
+    "README.md",
+    "Reports/Sample case report 1.pdf",
+    "Reports/Sample case report 2.pdf",
+    "Reports/Sample case report 4.pdf",
+    "Reports/Sample case report 5.pdf",
+    "Reports/sample case report 3.pdf",
+    "assets/architecture.png",
+    "assets/screenshots/01-dashboard.png",
+    "assets/screenshots/02-new-case.png",
+    "assets/screenshots/03-image-preparation.png",
+    "assets/screenshots/04-landmark-review.png",
+    "assets/screenshots/05-bone-level-results.png",
+    "frontend/public/LOGO.png",
+    "frontend/public/LOGO_sidebar.png",
+    "frontend/src/assets/demo/T1_overlay.png",
+    "frontend/src/assets/demo/T2_overlay.png",
+    "frontend/src/assets/demo/T3_overlay.png",
+    "frontend/src/assets/demo/case_150/150.jpg",
+    "frontend/src/assets/demo/case_150/T1_overlay.png",
+    "frontend/src/assets/demo/case_150/T2_overlay.png",
+    "frontend/src/assets/demo/case_150/T3_overlay.png",
+    "frontend/src/assets/demo/case_18/18.jpg",
+    "frontend/src/assets/demo/case_18/T1_overlay.png",
+    "frontend/src/assets/demo/case_18/T2_overlay.png",
+    "frontend/src/assets/demo/case_18/T3_overlay.png",
+    "frontend/src/assets/demo/case_51/51.jpg",
+    "frontend/src/assets/demo/case_51/T1_overlay.png",
+    "frontend/src/assets/demo/case_51/T2_overlay.png",
+    "frontend/src/assets/demo/case_51/T3_overlay.png",
+    "frontend/src/assets/demo/demo_xray.jpg",
+    "frontend/src/data/demo/case_150/model3_predictions.json",
+    "frontend/src/data/demo/case_150/predictions.json",
+    "frontend/src/data/demo/case_18/model3_predictions.json",
+    "frontend/src/data/demo/case_18/predictions.json",
+    "frontend/src/data/demo/case_51/model3_predictions.json",
+    "frontend/src/data/demo/case_51/predictions.json",
+    "frontend/src/data/demo/model1_predictions.json",
+    "frontend/src/data/demo/model2_landmark_candidates.json"
+  ],
+  "prospective_release_assets": [
+    {
+      "path": "Installer/PeriodontalIQ-Setup-1.0.0-x64.exe",
+      "bytes": 953614650,
+      "sha256": "a1bcddfbef7727d87ea8ee2f55e413ae398f5e41e51983cd673d63b0554a0782",
+      "channel": "GitHub Releases only; never a source commit or pip payload",
+      "contains_model_weights": true,
+      "publication_status": "NOT CLEARED FOR PUBLIC DISTRIBUTION",
+      "requires": [
+        "Model/dataset redistribution and notices review",
+        "Installer security, content and independent-machine review"
+      ],
+      "installation_evidence": {
+        "status": "OWNER_REPORTED_LOCAL_INSTALL_AND_RUN_SUCCESSFUL",
+        "independent_clean_machine_testing": "PENDING",
+        "basis": "Owner confirmation; no retest performed for this update"
+      }
+    }
+  ],
+  "excluded": [
+    "All standalone trained checkpoint formats and backend/models/",
+    "Installer binaries from source/pip; any separate Release remains subject to review",
+    "Unrelated PDFs; the five exact report originals remain listed but held for review",
+    "Archives, environments, caches, build outputs, package metadata, runtime records, credentials",
+    "Historical duplicate README folder and PACKAGING_REPORT.md"
+  ],
+  "manifest_integrity": "Only the manifest's own entry omits its size/hash to avoid recursive hashing.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 3422,
+      "sha256": "5a5cf63c62c4444705920acebe9191e8500566c2c9e35d4accd9ee882fa52bb8",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1072,
+      "sha256": "5184e54cf8c3b7b4ce6389371eccbf469c769b1bf0422d5c49c100b2a4de6936",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "MANIFEST.in",
+      "bytes": 1268,
+      "sha256": "c7de79a4f233b9b8971f6e21a7b1f889d1484a8479cdfee4c884e684c2ead427",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "PUBLICATION_MANIFEST.json",
+      "bytes": null,
+      "sha256": null,
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "PUBLICATION_READINESS.md",
+      "bytes": 13286,
+      "sha256": "52b5e5207d7778ecf332936e007c2f4d21aa5fc96ed5a5e6c1000630d3c04187",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "PUBLICATION_SAFETY.md",
+      "bytes": 3766,
+      "sha256": "35714243eeddc12cff28229d1a793be06544420828ec9a277484ac60a8179612",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "README.md",
+      "bytes": 21665,
+      "sha256": "8fa05f28bbd77ac6be3222ee59b02ed12259820ac401913115dc0bd04529a7cf",
+      "manual_review": true,
+      "publication_status": "BLOCKED_BY_LINKED_REPORTS"
+    },
+    {
+      "path": "Reports/Sample case report 1.pdf",
+      "bytes": 137347,
+      "sha256": "55887dac9412398aa656033558a379250f240f16681b3148ad11232d3593769a",
+      "manual_review": true,
+      "publication_status": "PENDING_RESEARCH_DISCLAIMER_REVIEW",
+      "report_assessment": {
+        "privacy_review": {
+          "status": "COMPLETE",
+          "review_date": "2026-11-11",
+          "basis": "Owner personally reviewed all five PDFs and confirmed no patient names or personally identifying information; metadata inspection found no identifying metadata concerns."
+        },
+        "dataset_provenance": "Owner-confirmed DenPAR radiographs",
+        "dataset_attribution": "Official citation, source, CC BY 4.0 link and overlay attribution recorded in README.md and THIRD_PARTY_NOTICES.md",
+        "saved_revision_review": "MATCHED_CHECKED_REVISION",
+        "standalone_research_disclaimer_review": "PENDING",
+        "remaining_review_reasons": [
+          "Review the standalone research-only/non-clinically-validated disclaimer."
+        ]
+      }
+    },
+    {
+      "path": "Reports/Sample case report 2.pdf",
+      "bytes": 177049,
+      "sha256": "d1fb1af9839db1ae8eb3776335d52f03b1d883c7caeb2964b4938ff96326c954",
+      "manual_review": true,
+      "publication_status": "PENDING_REVISION_AND_RESEARCH_DISCLAIMER_REVIEW",
+      "report_assessment": {
+        "privacy_review": {
+          "status": "COMPLETE",
+          "review_date": "2026-11-11",
+          "basis": "Owner personally reviewed all five PDFs and confirmed no patient names or personally identifying information; metadata inspection found no identifying metadata concerns."
+        },
+        "dataset_provenance": "Owner-confirmed DenPAR radiographs",
+        "dataset_attribution": "Official citation, source, CC BY 4.0 link and overlay attribution recorded in README.md and THIRD_PARTY_NOTICES.md",
+        "saved_revision_review": "RECONCILIATION_PENDING",
+        "standalone_research_disclaimer_review": "PENDING",
+        "remaining_review_reasons": [
+          "Review the standalone research-only/non-clinically-validated disclaimer.",
+          "Reconcile printed measurements with the saved research-report revision."
+        ]
+      }
+    },
+    {
+      "path": "Reports/Sample case report 4.pdf",
+      "bytes": 211195,
+      "sha256": "f070739717f1787a232a782860ff5be633b38b3bff020648dd1a2c9532440f04",
+      "manual_review": true,
+      "publication_status": "PENDING_REVISION_AND_RESEARCH_DISCLAIMER_REVIEW",
+      "report_assessment": {
+        "privacy_review": {
+          "status": "COMPLETE",
+          "review_date": "2026-11-11",
+          "basis": "Owner personally reviewed all five PDFs and confirmed no patient names or personally identifying information; metadata inspection found no identifying metadata concerns."
+        },
+        "dataset_provenance": "Owner-confirmed DenPAR radiographs",
+        "dataset_attribution": "Official citation, source, CC BY 4.0 link and overlay attribution recorded in README.md and THIRD_PARTY_NOTICES.md",
+        "saved_revision_review": "RECONCILIATION_PENDING",
+        "standalone_research_disclaimer_review": "PENDING",
+        "remaining_review_reasons": [
+          "Review the standalone research-only/non-clinically-validated disclaimer.",
+          "Reconcile printed measurements with the saved research-report revision."
+        ]
+      }
+    },
+    {
+      "path": "Reports/Sample case report 5.pdf",
+      "bytes": 95182,
+      "sha256": "554ecc0a6075a65863a2d36330c42d9fcac829749b802d6289b7943df0fc469c",
+      "manual_review": true,
+      "publication_status": "PENDING_REVISION_AND_RESEARCH_DISCLAIMER_REVIEW",
+      "report_assessment": {
+        "privacy_review": {
+          "status": "COMPLETE",
+          "review_date": "2026-11-11",
+          "basis": "Owner personally reviewed all five PDFs and confirmed no patient names or personally identifying information; metadata inspection found no identifying metadata concerns."
+        },
+        "dataset_provenance": "Owner-confirmed DenPAR radiographs",
+        "dataset_attribution": "Official citation, source, CC BY 4.0 link and overlay attribution recorded in README.md and THIRD_PARTY_NOTICES.md",
+        "saved_revision_review": "RECONCILIATION_PENDING",
+        "standalone_research_disclaimer_review": "PENDING",
+        "remaining_review_reasons": [
+          "Review the standalone research-only/non-clinically-validated disclaimer.",
+          "Reconcile printed measurements with the saved research-report revision."
+        ]
+      }
+    },
+    {
+      "path": "Reports/sample case report 3.pdf",
+      "bytes": 151539,
+      "sha256": "f83453d7553e8e1e5f374b8edddb41842c7c885ef484d94b8bc2a49335d39da6",
+      "manual_review": true,
+      "publication_status": "PENDING_RESEARCH_DISCLAIMER_REVIEW",
+      "report_assessment": {
+        "privacy_review": {
+          "status": "COMPLETE",
+          "review_date": "2026-11-11",
+          "basis": "Owner personally reviewed all five PDFs and confirmed no patient names or personally identifying information; metadata inspection found no identifying metadata concerns."
+        },
+        "dataset_provenance": "Owner-confirmed DenPAR radiographs",
+        "dataset_attribution": "Official citation, source, CC BY 4.0 link and overlay attribution recorded in README.md and THIRD_PARTY_NOTICES.md",
+        "saved_revision_review": "MATCHED_CHECKED_REVISION",
+        "standalone_research_disclaimer_review": "PENDING",
+        "remaining_review_reasons": [
+          "Review the standalone research-only/non-clinically-validated disclaimer."
+        ]
+      }
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 5646,
+      "sha256": "7512864a975797323a8f776d62eda4aa4480bb89fe6b3e2a2b59ac212b41da99",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "assets/architecture.png",
+      "bytes": 195184,
+      "sha256": "64edccf37c2204903c31a347a2090b00e33520189e0fc1947d047a44f38739ed",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "assets/screenshots/01-dashboard.png",
+      "bytes": 143396,
+      "sha256": "b63fc66733f92ac8f8c69ae643a0ad774c062881bd42ec9ee125a2753383fbce",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "assets/screenshots/02-new-case.png",
+      "bytes": 64190,
+      "sha256": "aa04fcbd2b1e6cb559dca27f6169145822dfb9fa5ac27ddf2a528244387e72fc",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "assets/screenshots/03-image-preparation.png",
+      "bytes": 329779,
+      "sha256": "0e94935e5ffe95bffb4bb23c190203f5700880616844ae82638f2c57be205b9a",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "assets/screenshots/04-landmark-review.png",
+      "bytes": 408651,
+      "sha256": "e59aa07eaf13330c56a66bb6d3083af5b81aba1c72cb28f1c75c8422c333193a",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "assets/screenshots/05-bone-level-results.png",
+      "bytes": 377419,
+      "sha256": "a43403611930fe8b862cf862c174cf314f455ac0128e3f530957872f501e4ab4",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "backend/Integration_v1/InferencePipeline/dentist_review_generator.py",
+      "bytes": 5505,
+      "sha256": "016c7d69840cbd3ec0babf5a5e851131e3d42f3621046db6dbbcae8632a57222",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/InferencePipeline/model1_inference.py",
+      "bytes": 3935,
+      "sha256": "e79da813ca14a9e900d0753c3546352187c6800f54624ea1f7790d5791ca6cc4",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/InferencePipeline/model2_inference.py",
+      "bytes": 6806,
+      "sha256": "58b8970edb51fefe0b20e24d07347e91e103a16e10e77c31ea08add3aa5b3567",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/InferencePipeline/model3_inference.py",
+      "bytes": 6694,
+      "sha256": "b6ef05a8dd1db990d5907cbf439c2714baef859b61c6708ffdd9f18be57c6ba9",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/InferencePipeline/run_pipeline.py",
+      "bytes": 7955,
+      "sha256": "1bff6c0d4b76a1dfc0fc8c685b761ce7412c0f72a453e0cdfe178c525463188c",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/InferencePipeline/tooth_crops.py",
+      "bytes": 4019,
+      "sha256": "9ec773477eda516b73c97c9d76836f3772bb3c35dec9ae5ae088840afa70409d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/InferencePipeline/xray_input.py",
+      "bytes": 3981,
+      "sha256": "c8201c5cc5eaa1b70e9264ea740dc727c46ebab37dabc33f6dacfb548d73bf85",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/approval_draft_guard.py",
+      "bytes": 2335,
+      "sha256": "a73cffb3ecb586aa50886504745757081429e2b4f09ffd4e0651aad8f5eb469e",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/approval_geometry_reconciliation.py",
+      "bytes": 7134,
+      "sha256": "aa0a21e1c1042ba4bcdc71b2151760b71ae46ee0a2d3c0c03eba6e7be1939fa2",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/approval_persistence.py",
+      "bytes": 4433,
+      "sha256": "cd2fbbca626b7d8692912544877998a96d7a1d8980eb438569a2436c1d9c8205",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/approved_snapshot.py",
+      "bytes": 7120,
+      "sha256": "8f507ef0bad8d60b7173b0bcfdc992f0c8ad5dc91af7164f708818c385e78d1d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/association_policy.py",
+      "bytes": 2078,
+      "sha256": "c9e8675c8a37e01f9d56404c34202b6758e9972b2edd5527bf283c446df2b67e",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/association_proposals.py",
+      "bytes": 23001,
+      "sha256": "7bf0137251a66fb419818a00acecb08b86bcb320dd9f58238f13f6a14c61bc16",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/frontend_bridge.py",
+      "bytes": 6656,
+      "sha256": "417060ad1a0b14230a9e2bffd27459b4c8d2766b1f7d709303d8e07e0f864e82",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/guarded_apex_filter.py",
+      "bytes": 8037,
+      "sha256": "87f3d70b8a4e8ecbeb210d47db52c5745ea46ba3211ae9a16be85b8d79f49d9e",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/landmark_draft_validation.py",
+      "bytes": 7343,
+      "sha256": "bef886502d5311c3a2e74b12f80aa68fda6d0ee71fdb0c164b0cafe1e21c86b9",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/local_api.py",
+      "bytes": 29858,
+      "sha256": "4b6ce5eb104d1d1a120b1ce96fdf5530069f5dc76d08593a69c31adea667e835",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/review_audit.py",
+      "bytes": 6701,
+      "sha256": "84980ff51314f824be138260f1ce1f9e5e1a7a722f68be52eed5117928142821",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/LocalAPI/reviewer_auth.py",
+      "bytes": 7658,
+      "sha256": "9237234e7da4112d0aa58c080f99eec090460be6148184ef390d5e8a84a65d62",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/MeasurementEngine/bone_loss_geometry.py",
+      "bytes": 2299,
+      "sha256": "7473b22c30e4058dec0386ab57f7fe50f59fd825d44c8af5bb13521c687e907a",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/MeasurementEngine/case_measurements.py",
+      "bytes": 2510,
+      "sha256": "7ad80c1d751e5ef8c4fb71dbefc2229246f2ce367ff7e4bc0126f788ab16b551",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/MeasurementEngine/measurement_processor.py",
+      "bytes": 4197,
+      "sha256": "168c335f05730905d7822c07c2cae649278c7a9c622f2169b367ec97dbae07db",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/MeasurementEngine/measurement_processor_minimax.py",
+      "bytes": 5662,
+      "sha256": "57ae72a30ed3487ee9f14c6c1bb46cc1b17a5972257642b1533f7cc630e5d18f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/MeasurementEngine/minimax_measurement.py",
+      "bytes": 3534,
+      "sha256": "fda4e10ce3b4a01c4d2259d9b7c9ea308f4df96916028acfbb8da5995c7afabd",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/Integration_v1/MeasurementEngine/review_approval.py",
+      "bytes": 9654,
+      "sha256": "a53190d3c9fccccbdd306979474122cd4cacc4e9008ec18068d80d6c10465e04",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/patient_registry.py",
+      "bytes": 3905,
+      "sha256": "feab1723f79e9d61ddb26e2b3575deac09d65bffdd6cfd06cfbc9f00015ad0ef",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "bytes": 159,
+      "sha256": "10fbbb2bd039ab21d930a02ee50be58b15f081db81da9c23306cc72e97704063",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/research_case_report.py",
+      "bytes": 23760,
+      "sha256": "3fdc6584361725950bd3c3d7074174cbae4e86982a0c56b899ab586feafae2ef",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "backend/windows_api.py",
+      "bytes": 5168,
+      "sha256": "7790c9edeff9a64abdbb22c09e152f6c9e7ed7f14ee47f6f6677e363647e6104",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/components.json",
+      "bytes": 414,
+      "sha256": "9820835141c54e5b5dfbb68b3c3790db73c9ebfb967884ae3fccd058d698a1a6",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/eslint.config.js",
+      "bytes": 765,
+      "sha256": "c55264234fef783629810643d995cd522c3adaeb60e7157906310607292015a3",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/index.html",
+      "bytes": 907,
+      "sha256": "17e3cffd415141fdc912a9f49ee2f742b6524ecdca4ec18f0d1475376605e348",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 232670,
+      "sha256": "4a5b070ce7edbe6dcd817eee58da06d47c7549a9942c211855ef451abc5cad98",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 2732,
+      "sha256": "a43ed4433c09cd7bac16dc3628a2edba632b0686348791053f4fc4bab4dec732",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/postcss.config.js",
+      "bytes": 81,
+      "sha256": "e32657baf631d7c5f4dc67b4b2ee0ec8e7d5b3c41860e09cddce7c0377cd80bc",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/public/LOGO.png",
+      "bytes": 1939223,
+      "sha256": "1d54631d4b24ec03d902ebfc9508da2e9154d8e9920f79e9fdd51a52178d29e0",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/public/LOGO_sidebar.png",
+      "bytes": 1395635,
+      "sha256": "0978465e54587e44151272db924c88375aba1ebad33867d203dfb32ca30772b2",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/App.css",
+      "bytes": 606,
+      "sha256": "a0715e0a09edbd0fbde65816a75e0fa0fc8b314c5260c0768c19bf3aac22621a",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "bytes": 1711,
+      "sha256": "15be20c22ae5cdc284a718a059af76e835448aaae4b294cd4f37dba1a7c32452",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/assets/demo/T1_overlay.png",
+      "bytes": 7120,
+      "sha256": "0c8211dee5e1936d7b2efa00a0ece0fb2306050e3d66135e893ce3724d45a04a",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/T2_overlay.png",
+      "bytes": 7838,
+      "sha256": "fcae477db5e3c6e1984718db8f819b094eba9a038663fe0847983235d497cb5c",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/T3_overlay.png",
+      "bytes": 7486,
+      "sha256": "13203e5328e546f567c05382c6054525247287b9e73b569900eb21aa99e0e0c3",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_150/150.jpg",
+      "bytes": 61881,
+      "sha256": "26556f0ae4f1f25cde8b6203c3a5eeab9aeb5ad285f4b9d1f825fc0ad77d3c66",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_150/T1_overlay.png",
+      "bytes": 7093,
+      "sha256": "828f25a354db080c643154efb8ad7ab937cdfedecbc65fc420c606aa28375de5",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_150/T2_overlay.png",
+      "bytes": 6417,
+      "sha256": "d6c4af752252442c758cab98aa90ac05e621e465064ddf7ef40c54173dcef2d7",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_150/T3_overlay.png",
+      "bytes": 7144,
+      "sha256": "1189a0f0ca039f51651cbdc3c813d5d404d4179898dac842ee5d63b07a09463d",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_18/18.jpg",
+      "bytes": 69593,
+      "sha256": "2a5e760e1708cb525ac0ae4eef00032c7a4a287e647e97661d7865919f382e41",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_18/T1_overlay.png",
+      "bytes": 5465,
+      "sha256": "546962aaf2227b36f2e969f6f197ab184dfdd3c6229221de8d2009e5bedd66a0",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_18/T2_overlay.png",
+      "bytes": 5739,
+      "sha256": "e9d309e52147f626c4f218853f36ec62e03c93a0e8801bdb1a9948eee02112ef",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_18/T3_overlay.png",
+      "bytes": 5444,
+      "sha256": "56383690523dbd88c081768ef402ede73023b8ffe0654b810c701dd78918f530",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_51/51.jpg",
+      "bytes": 62555,
+      "sha256": "3340ae5fd17c4464e122d6dea17e3d6d72f18745d1c20c87ce4d4669bd0fbef3",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_51/T1_overlay.png",
+      "bytes": 6836,
+      "sha256": "57ccebd2148b5043fe381ec0897de6706ca7e7e781f0872d03dd6f8b880a2c96",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_51/T2_overlay.png",
+      "bytes": 7392,
+      "sha256": "1de7e0b8c68ae6adcf396e61d000515d07a80ab5d6d97ee248ccf403e5f58101",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/case_51/T3_overlay.png",
+      "bytes": 6857,
+      "sha256": "04b4329507e62ef5d321794f3576967c56c1fc436e1d9cb4e22900a08f4fd9ab",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/assets/demo/demo_xray.jpg",
+      "bytes": 136810,
+      "sha256": "41f93565fe1ce53b3eb7f42ed4829f8b4b01b71ff3ce2f477d68ed77110acb3b",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/components/AppSidebar.tsx",
+      "bytes": 4336,
+      "sha256": "ea021d24e0f86e937b3649447455009a62e5a244bd59a86120ac900e4ddbd9ec",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/EmptyCaseState.tsx",
+      "bytes": 1020,
+      "sha256": "025a4543d79750e7d06ac5b836b0199fb5a812ba199a1073e76f17bf3059da67",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/NavLink.tsx",
+      "bytes": 751,
+      "sha256": "c09f73102288d8a89e5e7b728715ba0697783c43b687e20dedce3536aa7049df",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/RecentCasesTable.tsx",
+      "bytes": 5417,
+      "sha256": "ccf813f4a4689dd495259cf8a70b48fe183da2c54097894f55ee05481bd49708",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/SummaryCard.tsx",
+      "bytes": 1759,
+      "sha256": "43be00c02798c8101bccc86483c3851c64f681d046e0c309c5a47e8cb218c8c2",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/patients/BoneLossResults.tsx",
+      "bytes": 6503,
+      "sha256": "c79d2a01d367ee75bb8474abf4558ef3b7f063b8b8bcda6b7c2b6503c3d65607",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/patients/PatientPageShell.tsx",
+      "bytes": 1121,
+      "sha256": "a7795ea0189051dd20565f4cef41ff59d2b4998138a07f8b0de6054fd4257a47",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/patients/PatientReports.tsx",
+      "bytes": 3866,
+      "sha256": "136fffc3034b3025f612671b42d7601e5a9a703fe12235642fe91b33f6b69474",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/accordion.tsx",
+      "bytes": 1976,
+      "sha256": "9587b5ca80cf0aa68bc2a4e6baacebbe07eab14e1c66c6b6420033aeca9219d1",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/alert-dialog.tsx",
+      "bytes": 4322,
+      "sha256": "f44f572a9230087e377795ed77b33f412060b3a92f072350ff750ef19c46dfac",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/alert.tsx",
+      "bytes": 1546,
+      "sha256": "6352c232d36b2aeb20cce9692fecd98a472c8bb0b8c3f8a45446c433382e2da7",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/aspect-ratio.tsx",
+      "bytes": 143,
+      "sha256": "d72c73d629e37995a0a71647d851d68d6fdcd7ec120797f36ab83a8ee89f2cab",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/avatar.tsx",
+      "bytes": 1365,
+      "sha256": "4a8bc00e5514912c54d414e207266fa100906aec2754d590adcc8ccc46d4c5c9",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/badge.tsx",
+      "bytes": 1074,
+      "sha256": "e1cb2abd0b11094e4b2dea21b3e0c00640055e58576afa1e38b59506dcf78d06",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/breadcrumb.tsx",
+      "bytes": 2687,
+      "sha256": "e5589a54c1ed42101bb24cd67bbc72469fbfbe6b694c46e006424375ad77183e",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/button-variants.ts",
+      "bytes": 1233,
+      "sha256": "ddf74df568d54df34772fa365d675e43e129449ea8e2a7ef5495d957f1738ba0",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/button.tsx",
+      "bytes": 721,
+      "sha256": "0507a6d251bfe58c1d927d47b640d0eaf781741757f6034f1f0ef7293f65a6f5",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/calendar.tsx",
+      "bytes": 2572,
+      "sha256": "ff0621f7f1e9283c7d6eb75bd5bedca105dc96beb62492dab5b5753bcb59b384",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/card.tsx",
+      "bytes": 1785,
+      "sha256": "bdfb74248321c52e89c2129d9d8088a56a3e33dd7850a7c9b0563a7b5ac937a0",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/carousel.tsx",
+      "bytes": 6249,
+      "sha256": "561cab7fcb619deed3532d027cbf18ef8e3ebae9def4206b0d36bd22b8474c3a",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/chart.tsx",
+      "bytes": 9987,
+      "sha256": "a759d32aa240fa6e929f204b04252e45d6ae458558eebd37dccf4ae9e05ab5e2",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/checkbox.tsx",
+      "bytes": 1053,
+      "sha256": "178f8177bedb1704b4dd3e748f4826848981c8af43178c04e1a276a7f017cf1f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/collapsible.tsx",
+      "bytes": 320,
+      "sha256": "fbe07841b794e0d7d08e87ddaaafadf1dc0c63ecc8389cd2c5b4a0a3f5500df1",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/command.tsx",
+      "bytes": 4808,
+      "sha256": "4be2c759bafbc3b962837c39d1aeb12070008113965cb801f3ca5a6344f22582",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/context-menu.tsx",
+      "bytes": 7191,
+      "sha256": "2d294c5e421c41b817f1644f2d54bfdde628cffae2682e69ca504ae754739ad6",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/dialog.tsx",
+      "bytes": 3761,
+      "sha256": "8e755711b3fd5e8d7339baea7627da546293fe2df1a88775729c2857e0de4b57",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/drawer.tsx",
+      "bytes": 2941,
+      "sha256": "3739cdfc80503412db604efb3ac0149db5f7cd5fec18508839d18dec195720e1",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/dropdown-menu.tsx",
+      "bytes": 7260,
+      "sha256": "b1ede0a4144b64853dc7ba62d184c09df479482eada86f936ce5b3d0b67a9a19",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/form.tsx",
+      "bytes": 4000,
+      "sha256": "67ddf1ffb8223def7f4b9b1ea8f148d18cfd6607b62feb98417f194a893f805d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/hover-card.tsx",
+      "bytes": 1193,
+      "sha256": "8d606e166ef5f9bc4fc3efb1f6ce2f4bb376177a2c6fef16f67f87ad2d13d005",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/input-otp.tsx",
+      "bytes": 2166,
+      "sha256": "a301658db5430d30108004cf05cb9469457a882f93dc057097f777ade4ca5423",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/input.tsx",
+      "bytes": 799,
+      "sha256": "aacef8933fe99ab553e12a82c874a23c97e2b5602eb6f00018454fa0a8d4f7f2",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/label.tsx",
+      "bytes": 696,
+      "sha256": "d5dc9497cbb28a5401b864bd44a15f010c302584fbe8e07e015dbe443f103753",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/menubar.tsx",
+      "bytes": 7863,
+      "sha256": "9a44756ba91e4c486b30574910b72f58c136c7a9281ccf0c13bf366962c7cdaf",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/navigation-menu.tsx",
+      "bytes": 5000,
+      "sha256": "84963fc0b7eb99724a3578fdf95c6188428774d60765f9d810aa390c4d867d89",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/pagination.tsx",
+      "bytes": 2738,
+      "sha256": "cb82e5b4fc7d9c7480b80e4d3dadb2d482ddf191428f2aff7a85e002c0267099",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/popover.tsx",
+      "bytes": 1239,
+      "sha256": "ee5f78ece57c9e8eb5f9b4186e2bb9ebe46b69b52f03f1edd9a601883bc64772",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/progress.tsx",
+      "bytes": 765,
+      "sha256": "bdc4847f05de3aea1276966e0df9b4a293297f0ca7d7b430a1cb16cf5626728f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/radio-group.tsx",
+      "bytes": 1447,
+      "sha256": "995ec983735b204597f11ae5dd22ba0175dfc633da2ddecf222847bbca387adb",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/resizable.tsx",
+      "bytes": 1696,
+      "sha256": "a31af34c14c7c86612d1c2e51c90da59e0edae37dab5210bc1dd2c91dc2f3edd",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/scroll-area.tsx",
+      "bytes": 1608,
+      "sha256": "998181a10164aa6e508210064ba61b2f772a92958d7bb2141867007f0ebd9783",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/select.tsx",
+      "bytes": 5575,
+      "sha256": "a2b62120a033b36c8d6c4a1693aa9231645fa69251740e15eacec24c1eea4d82",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/separator.tsx",
+      "bytes": 698,
+      "sha256": "6c271e740c3d7b54947bb727383e5355788f0176b7b683c3bb970cad9883dded",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/sheet.tsx",
+      "bytes": 4197,
+      "sha256": "e7d726b34d0f3214f597a844c7f2c4fc869933f7433eddb74e7fd2eb92500be3",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/sidebar-context.ts",
+      "bytes": 574,
+      "sha256": "6a352483700039e3844b9e7fa134b85ed5fec0af4e722101722af8710c4476d9",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/sidebar.tsx",
+      "bytes": 22389,
+      "sha256": "83d4e4acb87a4cb996a74c64655e6ae348cc991cdadef87a35c172f2e95f2e3f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/skeleton.tsx",
+      "bytes": 234,
+      "sha256": "a229c310b9cbcb01ddd5e580865a6f14a19061aff7f6a97ef82a40b6a83583a4",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/slider.tsx",
+      "bytes": 1065,
+      "sha256": "b81a683197551322cd8f13653bc955ad4c3bca6fe62376d33acb2bcd04361d02",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/sonner.tsx",
+      "bytes": 863,
+      "sha256": "08cb81ea64ff0f1c56fd517c3dff1f44c1b8a88d244b6b3f5c50f4668f79749e",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/switch.tsx",
+      "bytes": 1147,
+      "sha256": "99cda942c2d215d8f25dd33ae06ed1278bcf912b262ed0e907b04f35881ac507",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/table.tsx",
+      "bytes": 2694,
+      "sha256": "fab18d9eeb84781f534330ff4b2c2cbe3a93f9bdf5c449debff2f682a83a4876",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/tabs.tsx",
+      "bytes": 1897,
+      "sha256": "b313d08a8c85e586a282b615cf30ce0b6ec1eca3ea92149b731f14b4082f4d71",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/textarea.tsx",
+      "bytes": 738,
+      "sha256": "1b43012d40d2fc4363ddee86c0988f6668cd2dc8d5a022352fd950d5ad340d0d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/toast.tsx",
+      "bytes": 4798,
+      "sha256": "8f4db67ae4633904c3cccee6629a1061472bb23f5368e5b7e72a306cc494f9d3",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/toaster.tsx",
+      "bytes": 730,
+      "sha256": "600d661340ddc3ee7b5f9088684e1b3072cf60c9275b2f84bf4860dc29fe0fba",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/toggle-group.tsx",
+      "bytes": 1723,
+      "sha256": "4a494c69b3c46d84062d7e8a5e77f1cf881d91ab40aebf1be578a230558fc837",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/toggle-variants.ts",
+      "bytes": 859,
+      "sha256": "c152f245929fea0bd57c146b6ee09ba7e2f2a01bf950705e3ce28b680bdfcdff",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/toggle.tsx",
+      "bytes": 666,
+      "sha256": "1fc65b7f8cec18c9bd395c438779468e7e751f03b3f4f3d9e8406b9853f6f501",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/tooltip.tsx",
+      "bytes": 1155,
+      "sha256": "bd9361649477cf9496f4b48415a2eafb9ae1ebca81af58a29b61b1516adc88c1",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/ui/use-toast.ts",
+      "bytes": 82,
+      "sha256": "d48c4c490e5101aa42ceed9b8ca49642d66152ba11daf7ee6c29bee0f5172c37",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/AnalysisWorkflow.tsx",
+      "bytes": 5132,
+      "sha256": "6f97f47cc7cc88b01f2760c18399a20a8e67a30d55eda36f3c688e701be13b49",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/CaseHeader.tsx",
+      "bytes": 1079,
+      "sha256": "1d28df1aa248a160a105b8efa05d632c10ce61d1ddfc6dfa9919ba9197089d23",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/CaseInformation.tsx",
+      "bytes": 1892,
+      "sha256": "93b0227f3d7863af437b782b295bdacefd3ffb0b14894f88f4e7b2ce2796f8d6",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveApprovalPanel.tsx",
+      "bytes": 8695,
+      "sha256": "d8205ceb6d945a33e9f79532634d92ed57b6ecf8dfe19d4713d6190facebb4f1",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveAssociationPanel.tsx",
+      "bytes": 2630,
+      "sha256": "8aeb2b5fbe2ea5d6cc7119eeac4aec8752d2611b6689d6e9a3a4d2cbb46780c8",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveConfidenceDetails.tsx",
+      "bytes": 2387,
+      "sha256": "ce31c6915ea86f6048f87214024d47fcac5570948c2b85661ae6a27921742c80",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveDentistReviewPanel.tsx",
+      "bytes": 8228,
+      "sha256": "d301ab15e01b384453af891643c803028ccf0ad6f3a3d99d182bd8d00edff5e9",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveExplainabilityPanel.tsx",
+      "bytes": 6957,
+      "sha256": "41534ca13118115ecf38cce7bc1abd6c1c3b378e4a40a83357feee5cbf688c27",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveFilteringSummary.tsx",
+      "bytes": 1301,
+      "sha256": "163c46341e9d7f9dbdb9ad7e9d45775bba3f2cc802965d06518bcc321be14d88",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveImagePreparation.tsx",
+      "bytes": 6733,
+      "sha256": "399f953dad19564d261345bbd48cec7e9b2731b35aa9cba7f1777c83b60e6a30",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveImageQualityPanel.tsx",
+      "bytes": 2754,
+      "sha256": "26daa7707c99a7dd0e840e9f5d18124f79a4a0bfc993cf3a97c20c928127dc2f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveMeasurementDisplay.tsx",
+      "bytes": 5939,
+      "sha256": "726492e239a7fa43fc71b113dc4749c105ca0bf1a7a1de5703c32924f4079e13",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/LiveReportManagement.tsx",
+      "bytes": 10507,
+      "sha256": "5d2ad7c0ab30c4f81a8bcc2e404faa3bea5b3c82f67ec73c36fb108c14f0fe03",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/RadiographViewer.tsx",
+      "bytes": 1731,
+      "sha256": "cc97ebc7fa570090b1f87f7f6db696a393b6ca338e2545a0fcd5cbc9ffb4ddf0",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/ToothDetectionStage.tsx",
+      "bytes": 4839,
+      "sha256": "927587b08a4ae0e94cb71201c540f48bd2cd70f47ca55c3c7bab98d685b698ad",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/WorkspaceActions.tsx",
+      "bytes": 902,
+      "sha256": "2dc26797d9e4a7a8c634e4242b46e1d092922167ae82c9f55f2a0c85b5f80a78",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/demo/DemoAnnotationStage.tsx",
+      "bytes": 22654,
+      "sha256": "48e4241ef358ac27f3f2d5db86ae8e17de0f05dbe6558b382043944893a82155",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/demo/DemoCaseSelector.tsx",
+      "bytes": 940,
+      "sha256": "28623652fdf1b30fc5ace7f337c8592676670c38243e2d01297f60ef16146b6f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/demo/MeasurementStage.tsx",
+      "bytes": 13910,
+      "sha256": "62fc6b3c7a35f4e7bc2b476c2bf5c6d275a6a70b90ebe3f6cbbed3dc7ec854ea",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/demo/ReportStage.tsx",
+      "bytes": 13542,
+      "sha256": "f1bc96f61ce98b234eea07b909c4866d46c3708c4e0b385cdd0632607445ff82",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/demo/StepApprovalBar.tsx",
+      "bytes": 2696,
+      "sha256": "c8e751f6907e278495c9f7ba0cc0d4a593faff46a8f53fc8e2005c9b77ad3fc4",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/imageReview/ImageQualityReview.tsx",
+      "bytes": 5981,
+      "sha256": "a78d91b30f0d312d04229101231107ad42433c1c8b79f9755635185119950299",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/imageReview/ImageReviewActions.tsx",
+      "bytes": 1970,
+      "sha256": "56fe30f2579be0e3b6bb13648661c3e7c00d77474fa135201c66db7d6f386531",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/imageReview/ImageViewerControls.tsx",
+      "bytes": 1410,
+      "sha256": "53a524d054162b7b3014cb93e79db4bd1db093babe8c65f1af878220668d498e",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/imageReview/OrientationControl.tsx",
+      "bytes": 1681,
+      "sha256": "990bce74ef2e5fcbef163bbe6cf8715fc2416efd60ea35f21a0e588625ecc845",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/components/workspace/imageReview/QualityChecklist.tsx",
+      "bytes": 1891,
+      "sha256": "77445214d6defdabfae09fc9792ed32b23f5f17b4e274bd919786976796264fa",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/data/axisEstimate.ts",
+      "bytes": 3438,
+      "sha256": "4213348cc087bec4a872e45dd477d6c9b419a46a90b8590a3423a16fbab22544",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/data/boneLoss.ts",
+      "bytes": 7903,
+      "sha256": "5d8791653999a5a068f20ff2488db752e0ed795c28dafc9b5bc5597c96cebe2b",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/data/caseStore.ts",
+      "bytes": 17342,
+      "sha256": "8d0a42dbf182ab69ee09e4a9b140abf4cca6f0b84f5bfbfbf474892311c355fd",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/data/demo/case_150/model3_predictions.json",
+      "bytes": 12875,
+      "sha256": "12a7118f1c1a1ef73bc042c6b469d3eb336976ee79437f9aff48ee9227a7e98b",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demo/case_150/predictions.json",
+      "bytes": 3092,
+      "sha256": "6bf7be51e0f16cd3a5b38b3904aa02a44dc6173856f6040213e05f7e9718ec48",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demo/case_18/model3_predictions.json",
+      "bytes": 12894,
+      "sha256": "3067f3aa6bebe2f584f0a0698d76370f6b83abd07acd9c5cd2e3c767bc8f5c6b",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demo/case_18/predictions.json",
+      "bytes": 3243,
+      "sha256": "804d4860df8792f8a515ef9e9caf1abac08961a2892256cac0f98f9b466ff7e7",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demo/case_51/model3_predictions.json",
+      "bytes": 12879,
+      "sha256": "40d4427044d082071f91493bc5bd9f98b3fff2628205a29ae826259574b402d2",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demo/case_51/predictions.json",
+      "bytes": 2446,
+      "sha256": "ba40941790d95d41fc563e7e43095d568e548c645af75a5b70ed5d02731d0ed3",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demo/model1_predictions.json",
+      "bytes": 683,
+      "sha256": "39d885b6fdddd6b3324fe41a2d7b5afaed450becc7337316f833b5fbdd425a55",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demo/model2_landmark_candidates.json",
+      "bytes": 1533,
+      "sha256": "c61b1f1d8328f888c0c674b550d6d343eed5d28d8d1cda89d424afe1c7932583",
+      "manual_review": true,
+      "publication_status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "path": "frontend/src/data/demoResults.ts",
+      "bytes": 11425,
+      "sha256": "f9ede222aa75f76c67d5881b8453d6f3da2a86819351f577606efae39eba3521",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/data/mockCases.ts",
+      "bytes": 1843,
+      "sha256": "b8154f1073b4d7dd4f2689533cea1f57b19a9f61915aa966da615f48bcb1a583",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/data/reportSummary.ts",
+      "bytes": 6176,
+      "sha256": "fce8fd104cedb6c3d41f1f803001902db39ac0fcf77a51562a53fa155c9b08ed",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/data/stepApproval.ts",
+      "bytes": 6961,
+      "sha256": "2d5e160e7aea043cfe2504f2590f9807b78b96a82998a25395a2eed5bc2ff6e0",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/hooks/use-mobile.tsx",
+      "bytes": 576,
+      "sha256": "21eff740f9e5c965c7f0782925a7e8f67ddfcdf0f58b6613550f99c3e1c454e9",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/hooks/use-toast.ts",
+      "bytes": 3860,
+      "sha256": "78efafd61c12519e0abe16cbc73c6a0db41a554f856617ec609ee7f815b8e9da",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/hooks/useCases.ts",
+      "bytes": 1064,
+      "sha256": "9e90eaf9d06168e0a01706e7168709d3ff79e64881cc464ed64a0bcc2c07acdd",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "bytes": 4735,
+      "sha256": "1870ad22dc40aa65c9d75966d7a1181f8e6945229706add6f0b619e2ce2ea833",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/boneLossResults.ts",
+      "bytes": 9193,
+      "sha256": "eb6b4e3c786b9b55e4cf05f2ce1fee448d3c98c69e1af0536949e09b4ea3c1b6",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/caseSearch.ts",
+      "bytes": 2958,
+      "sha256": "7de3c5582759b9cc35febac557a0d2e175235a21dc7326d32537ff4d634fdc7f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveCaseNavigation.ts",
+      "bytes": 1492,
+      "sha256": "90f0babaef60aa579e040e3c8f3597f5ef5e3e21e6ac6cc1e28a7851b7a3b5a6",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveConfidence.ts",
+      "bytes": 2087,
+      "sha256": "886932fc49ccc91ee46490f33fd56437c7ebf7e251eb250b563758ccd72fa6f1",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveDentistReview.ts",
+      "bytes": 9911,
+      "sha256": "8378df69d77eacf63517d55b675ce80d9ccd48b1538921e3f6a9555211d6d17d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveDraftValidation.ts",
+      "bytes": 15797,
+      "sha256": "dfaf92db06427503777d97a5f97d4f90948402c2f99e0d1361d2752378de7349",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveExplainability.ts",
+      "bytes": 1561,
+      "sha256": "606047e662a793e1590a4ad03f61111f6060964c2b6c7f9ad7e440227b87cd81",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveImagePreparation.ts",
+      "bytes": 3402,
+      "sha256": "5ea538bcf50f51ee0c5a4fb42e72337c974cb0240b997e282dbf3dc61622debd",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveImageQuality.ts",
+      "bytes": 4516,
+      "sha256": "a8014f60a2d40a8af1cd82cdcddb711f304ff59eebd6be25ade1a676ae075927",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveInference.ts",
+      "bytes": 1801,
+      "sha256": "cd195b7dccccf6ef45cefdeb1fa3e459cdc0672a53870350b438ea21c0853db7",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveLandmarkAssociations.ts",
+      "bytes": 6104,
+      "sha256": "251545d3618aa7afe3da25e5dc44cd5c61cab9b906d163a65f5c4d2f9e1e7d07",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveLandmarkEditor.ts",
+      "bytes": 5082,
+      "sha256": "fb587fc60c53d58fe2ea7fb660b0cf9b9ef6d60419c4e3c02327ebf267e9f71c",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveMeasurements.ts",
+      "bytes": 9623,
+      "sha256": "244916a8f42fc29c76c1f0164979892799ac7dd03c230b72ffdb2a3b1a00a150",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/livePatients.ts",
+      "bytes": 11083,
+      "sha256": "50b2e375fba8b62f76a2e43544c67f053a09deff7ec0fb52464108588e0fd50d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveReports.ts",
+      "bytes": 11755,
+      "sha256": "66c1fe1baab6c9a1c6a66ea940f810624413f27e66b680bf9a8fdeeb93f38639",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveReviewActivity.ts",
+      "bytes": 7460,
+      "sha256": "dcbf4b91988e1bec0d312cb411d25beaa77e4ec6fa230cf2a502687bbfe64e2d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/liveRootGeometry.ts",
+      "bytes": 2641,
+      "sha256": "4753335e9ad0354aadfc116662051730ca54f072af47bea8fcd06df93e3118d3",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/patientRecord.ts",
+      "bytes": 2694,
+      "sha256": "492157524b8e1c5b9bca7af2e94b6c61add35bddef7481d55c358efbfffe67e3",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/report/annotatedImage.ts",
+      "bytes": 3759,
+      "sha256": "56b6d4b6cc9df5ffdea54edc06ec9d9f93d57fa3e0ccc46c660e72052212c723",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/report/buildPdf.ts",
+      "bytes": 9406,
+      "sha256": "af23e9d921c0eb45e3449512ab83b0835db91f0540c5e2fa3437f32247e97df5",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/report/patientReport.ts",
+      "bytes": 7261,
+      "sha256": "f6c2dc95f7823323ca6724de6a97ada4087751ab0ead268753da0bb6c85c62b2",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/useLiveNavigationProtection.ts",
+      "bytes": 1858,
+      "sha256": "d4f163c4c08f019156d57dcd03e290f7053c04a122ed4283eea4d287165a00a8",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/lib/utils.ts",
+      "bytes": 169,
+      "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "bytes": 161,
+      "sha256": "c633525e3d3cf96bf7ccbb096074f6af64fc02f82b2339a4abb357ebc34441fd",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/About.tsx",
+      "bytes": 7108,
+      "sha256": "1f8f4beae6d0a7f011c3f07432f59e3e96fe98a3ba281d71b1255e20259c9362",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/CaseHistory.tsx",
+      "bytes": 13327,
+      "sha256": "babb5feabe60b3139c8b409d1fcecb9e0294d32a032bdd1fb9fdfdb1e0e94ffa",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/CaseWorkspace.tsx",
+      "bytes": 4366,
+      "sha256": "f48643fb239f407cd6d6d25764daa6184364dd6b0bedd753b480a2d0b47bafa9",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/DemoCases.tsx",
+      "bytes": 3549,
+      "sha256": "92ac84afbb4314ee7d75797bb93eb797d9c879238559b01e2786fefed9e42e70",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/Index.tsx",
+      "bytes": 6120,
+      "sha256": "eb83a50a2e15fd10f2a3c364c4450a2cd3095f9dde4de9821b45254b63d899d6",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/LiveCasePreview.tsx",
+      "bytes": 43144,
+      "sha256": "ca029627921f3a76b46943ffa775af7458dfd48e9bc9352512944892b1b47594",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/LiveCaseReport.tsx",
+      "bytes": 15485,
+      "sha256": "5cd33e8ae7ee834aad2ea23f8d88d3ca9b6a98d444af67a360d0343dee007add",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/NewCase.tsx",
+      "bytes": 9488,
+      "sha256": "518ed9fa9233ca55fb696ac2616cd720e571f511642e859e13617987ccbaeb70",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/NotFound.tsx",
+      "bytes": 727,
+      "sha256": "a36a58816a781780bd3ffd098d916c5cf45c0908a618b897f489889c3d7fe80f",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/PatientDetail.tsx",
+      "bytes": 5734,
+      "sha256": "6e288aede2109ae361b6f6f70dfb1cf191952ec383658a94b3275ea2efe1eb01",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/PatientSearch.tsx",
+      "bytes": 2820,
+      "sha256": "cbedb4400c9375d3fa693850adecffbd1a21c2db5c65d87293569659048145ae",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/pages/Settings.tsx",
+      "bytes": 1578,
+      "sha256": "fa9e27170f5190a6b29a3ea134219979b253475308abfb5cb43fb24c35732f5d",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/tailwind.config.ts",
+      "bytes": 4646,
+      "sha256": "d4520440a916fd1e1c223ed21776765e862fc2b0f6e4638a8443fdf3421b6509",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/tsconfig.app.json",
+      "bytes": 635,
+      "sha256": "962b2e82e5daaa4a07e8dfd21c3b7eb99e28a09993293b0bb797838eb5bcb567",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "bytes": 396,
+      "sha256": "ba082fa3f7b61a3b1527d448c0560635d16f67d48c58db79a12cf5122a0ee3f7",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/tsconfig.node.json",
+      "bytes": 481,
+      "sha256": "a96b9ba5e40d95b92adf56431fdf9cbe25b5c2557621f0666615bff6889dfc50",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "bytes": 471,
+      "sha256": "400cf140009a1a9fde62d6700a0f54c973ae6710c527bdad2a73dc7e05543990",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 2584,
+      "sha256": "c6c8fe6223f2773e7f42aeb91d43c4c38f3a8a20219d620070c1b3dbacfdfecb",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "src/periodontaliq/__init__.py",
+      "bytes": 696,
+      "sha256": "e97426fce865294d6b12271275dd9dcac4cb515e73209d1b62d01b9d0c24cc2e",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "src/periodontaliq/__main__.py",
+      "bytes": 1479,
+      "sha256": "ae81aa0250733142e886ab9d98b9f5e78105eed3b08dac0c72123b287419174a",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "tests/test_research_checks.py",
+      "bytes": 12364,
+      "sha256": "0a681c75e7dab79612267b27a3730226f0c33cae7bcf67dad7866354c6049c35",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "tools/check_source.py",
+      "bytes": 1977,
+      "sha256": "ed0769e5fdd968da6bd4e1e0c418038539154e3e9be60677a44c339c9eeed6ad",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "tools/prepare_publication.py",
+      "bytes": 16516,
+      "sha256": "ea708279b831429efc300ac0fc769e4236b030adaa7b46d522a37b46b88855a1",
+      "manual_review": false,
+      "publication_status": "SOURCE_CHECKS_PASSED"
+    }
+  ],
+  "refresh_scope": "Targeted documentation/tool/LICENSE hashes and five PDF hash pins only; existing candidate list and prior checks retained; no source scan or installer inspection."
+}

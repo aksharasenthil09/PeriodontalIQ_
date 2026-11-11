@@ -1,0 +1,148 @@
+{
+  "case_id": "DENPAR-150",
+  "image": "150.jpg",
+  "image_width": 1168,
+  "image_height": 883,
+  "model1": "Mask R-CNN ResNet50-FPN V2",
+  "model2": "ResNet34LandmarkUNet",
+  "model2_status": "experimental_not_active",
+  "coordinate_system": "original_image_pixels",
+  "teeth": [
+    {
+      "tooth_id": "T1",
+      "confidence": 0.9994,
+      "bbox": [
+        729.46,
+        196.3,
+        1047.78,
+        804.83
+      ],
+      "mask_file": "T1_mask.png",
+      "cej_candidates": [
+        {
+          "x": 764,
+          "y": 393,
+          "score": 0.9992,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 755,
+          "y": 769,
+          "score": 0.9978,
+          "source": "experimental_ai",
+          "approved": false
+        },
+        {
+          "x": 900,
+          "y": 777,
+          "score": 0.9491,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "selected_for_demo": true,
+      "segmentation_approved": false
+    },
+    {
+      "tooth_id": "T2",
+      "confidence": 0.9993,
+      "bbox": [
+        120.73,
+        216.91,
+        448.87,
+        753.82
+      ],
+      "mask_file": "T2_mask.png",
+      "cej_candidates": [
+        {
+          "x": 151,
+          "y": 419,
+          "score": 0.8878,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 316,
+          "y": 709,
+          "score": 0.9658,
+          "source": "experimental_ai",
+          "approved": false
+        },
+        {
+          "x": 241,
+          "y": 713,
+          "score": 0.9569,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "selected_for_demo": true,
+      "segmentation_approved": false
+    },
+    {
+      "tooth_id": "T3",
+      "confidence": 0.9992,
+      "bbox": [
+        414.57,
+        233.02,
+        740.46,
+        823.22
+      ],
+      "mask_file": "T3_mask.png",
+      "cej_candidates": [
+        {
+          "x": 707,
+          "y": 438,
+          "score": 0.9987,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 449,
+          "y": 795,
+          "score": 0.9986,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "selected_for_demo": true,
+      "segmentation_approved": false
+    },
+    {
+      "tooth_id": "T4",
+      "confidence": 0.9984,
+      "bbox": [
+        1047.41,
+        184.62,
+        1157.47,
+        731.83
+      ],
+      "mask_file": "T4_mask.png",
+      "cej_candidates": [
+        {
+          "x": 1079,
+          "y": 383,
+          "score": 0.9867,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "apex_candidates": [],
+      "selected_for_demo": false,
+      "segmentation_approved": false
+    }
+  ],
+  "selected_demo_teeth": [
+    "T2",
+    "T3",
+    "T1"
+  ],
+  "active_landmark_model": "pretrained_model3"
+}

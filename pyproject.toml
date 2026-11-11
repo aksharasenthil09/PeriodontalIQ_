@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "periodontaliq"
+version = "0.1.0"
+description = "Local research application for reviewed periodontal bone-level measurements"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{name = "Akshara Senthil"}]
+dynamic = ["dependencies"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.scripts]
+periodontaliq-api = "periodontaliq.__main__:main"
+
+[tool.setuptools]
+include-package-data = false
+# Explicit packages retain the legacy layout without discovering models or case data.
+packages = [
+    "periodontaliq",
+    "periodontaliq._backend",
+    "periodontaliq._backend.Integration_v1",
+    "periodontaliq._backend.Integration_v1.InferencePipeline",
+    "periodontaliq._backend.Integration_v1.LocalAPI",
+    "periodontaliq._backend.Integration_v1.MeasurementEngine",
+]
+package-dir = {"periodontaliq" = "src/periodontaliq", "periodontaliq._backend" = "backend"}
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["backend/requirements.txt"]}
+
+[tool.setuptools.exclude-package-data]
+"*" = [
+    "*.[pP][tT][hH]",
+    "*.[pP][tT]",
+    "*.[cC][kK][pP][tT]",
+    "*.[sS][aA][fF][eE][tT][eE][nN][sS][oO][rR][sS]",
+    "*.[oO][nN][nN][xX]",
+    "*.[hH]5",
+    "*.[hH][dD][fF]5",
+    "*.[pP][kK][lL]",
+    "*.[pP][iI][cC][kK][lL][eE]",
+    "*.[jJ][oO][bB][lL][iI][bB]",
+    "*.[dD][iI][lL][lL]",
+    "*.[kK][eE][rR][aA][sS]",
+    "*.[wW][eE][iI][gG][hH][tT][sS]",
+    "*.[bB][iI][nN]",
+    "*.[tT][fF][lL][iI][tT][eE]",
+    "*.[pP][bB]",
+    "*.[pP][bB][tT][xX][tT]",
+    "*.[iI][nN][dD][eE][xX]",
+    "*.[eE][nN][gG][iI][nN][eE]",
+    "*.[pP][lL][aA][nN]",
+    "*.[mM][lL][mM][oO][dD][eE][lL]",
+    "*.[mM][lL][pP][aA][cC][kK][aA][gG][eE]",
+    "*.[cC][aA][fF][fF][eE][mM][oO][dD][eE][lL]",
+    "*.[pP][aA][rR][aA][mM][sS]",
+    "*.[mM][sS][gG][pP][aA][cC][kK]",
+    "*.[nN][pP][zZ]",
+    "*.[nN][pP][yY]",
+    "*.[gG][gG][uU][fF]",
+    "*.[gG][gG][mM][lL]",
+    "*.[pP][tT][lL]",
+    "*.[pP][dD][pP][aA][rR][aA][mM][sS]",
+    "*.[pP][dD][mM][oO][dD][eE][lL]",
+    "*.[pP][dD][oO][pP][tT]",
+    "*.[mM][aA][rR]",
+    "*.[mM][nN][nN]",
+    "*.[dD][aA][tT][aA]-*", "*.env", ".env*", "*.pem", "*.key", "*.p12", "*.pfx",
+    "*.sqlite*", "*.db", "*.exe", "*.dll", "*.png", "*.jpg", "*.jpeg",
+    "*.pdf", "*.zip", "*.whl", "*.tar*",
+]

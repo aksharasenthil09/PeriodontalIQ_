@@ -1,0 +1,10 @@
+# Source-inferred requirements; compatibility has not been resolved or locked.
+fastapi
+uvicorn
+python-multipart
+pydantic
+Pillow
+numpy
+scipy
+torch
+torchvision

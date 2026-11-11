@@ -1,0 +1,117 @@
+{
+  "case_id": "DENPAR-51",
+  "image": "51.jpg",
+  "image_width": 1171,
+  "image_height": 886,
+  "model1": "Mask R-CNN ResNet50-FPN V2",
+  "model2": "ResNet34LandmarkUNet",
+  "model2_status": "experimental_not_active",
+  "coordinate_system": "original_image_pixels",
+  "teeth": [
+    {
+      "tooth_id": "T1",
+      "confidence": 0.9995,
+      "bbox": [
+        526.26,
+        60.11,
+        750.89,
+        737.21
+      ],
+      "mask_file": "T1_mask.png",
+      "cej_candidates": [
+        {
+          "x": 556,
+          "y": 484,
+          "score": 0.9958,
+          "source": "experimental_ai",
+          "approved": false
+        },
+        {
+          "x": 706,
+          "y": 492,
+          "score": 0.9855,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 591,
+          "y": 69,
+          "score": 0.9979,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "selected_for_demo": true,
+      "segmentation_approved": false
+    },
+    {
+      "tooth_id": "T2",
+      "confidence": 0.9993,
+      "bbox": [
+        99.1,
+        88.24,
+        536.26,
+        723.29
+      ],
+      "mask_file": "T2_mask.png",
+      "cej_candidates": [
+        {
+          "x": 468,
+          "y": 463,
+          "score": 0.9992,
+          "source": "experimental_ai",
+          "approved": false
+        },
+        {
+          "x": 182,
+          "y": 493,
+          "score": 0.9805,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 146,
+          "y": 125,
+          "score": 0.9992,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "selected_for_demo": true,
+      "segmentation_approved": false
+    },
+    {
+      "tooth_id": "T3",
+      "confidence": 0.9842,
+      "bbox": [
+        863.76,
+        30.47,
+        1160.39,
+        684.61
+      ],
+      "mask_file": "T3_mask.png",
+      "cej_candidates": [
+        {
+          "x": 1019,
+          "y": 437,
+          "score": 0.9978,
+          "source": "experimental_ai",
+          "approved": false
+        }
+      ],
+      "apex_candidates": [],
+      "selected_for_demo": true,
+      "segmentation_approved": false
+    }
+  ],
+  "selected_demo_teeth": [
+    "T2",
+    "T1",
+    "T3"
+  ],
+  "active_landmark_model": "pretrained_model3"
+}

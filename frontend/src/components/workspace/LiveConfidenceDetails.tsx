@@ -1,0 +1,12 @@
+import { landmarkModelScore } from "@/lib/liveConfidence";
+import type { LiveLandmark } from "@/lib/liveLandmarkEditor";
+import type { LandmarkAssociation } from "@/lib/liveLandmarkAssociations";
+export function LiveConfidenceLegend() {
+  return <section aria-label="Confidence legend" className="space-y-2 border-t pt-3 text-xs text-muted-foreground"><h3 className="font-medium text-foreground">Model scores & dentist review</h3><p>Model 1 detection confidence: supplied tooth-detection score, not clinical correctness.</p><p>Model 2 heatmap peak score — uncalibrated: candidate heatmap score, not a calibrated probability.</p><p>Model 3 raw peak logit — not a probability: raw model score, never a percentage.</p><p>Scores use separate scales; no combined score or confidence categories are assigned. Dentist review is a separate explicit decision.</p></section>;
+}
+export function LiveLandmarkDetails({ point, original, association, added, reviewStatus }: { point: LiveLandmark; original?: LiveLandmark; association: LandmarkAssociation; added: boolean; reviewStatus: string }) {
+  // Existing Python landmark-to-candidate score associations are not confirmed.
+  const score = landmarkModelScore(null, null, point, added);
+  const coordinates = (value?: LiveLandmark) => value ? `${value.x}, ${value.y} px` : "Not available";
+  return <section aria-label="Selected landmark details" className="space-y-2 border-t pt-3 text-xs"><h3 className="text-sm font-semibold">Selected landmark</h3><dl className="space-y-2">{[["Landmark type", point.kind === "crest" ? "Bone level" : point.kind.toUpperCase()], ["Tooth ID", association.toothId ?? "Unassigned"], ["Root association", association.rootId ?? "Unassigned"], ["Image-side association", association.imageSide ?? "Unassigned"], ["Original AI coordinates", added ? "Not applicable" : coordinates(original)], ["Current edited coordinates", coordinates(point)], ["Origin", added ? "Dentist Added" : "AI-generated"], ["Available model score", added ? "Dentist Added — No AI Confidence Score" : score ? `${score.label}: ${score.value}` : "Not supplied with a validated candidate association"], ["Score type", score?.scoreType ?? "Unavailable"], ["Review status", reviewStatus]].map(([label, value]) => <div key={label}><dt className="text-muted-foreground">{label}</dt><dd className="break-words">{value}</dd></div>)}</dl></section>;
+}

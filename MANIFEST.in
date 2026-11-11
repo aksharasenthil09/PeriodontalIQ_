@@ -1,0 +1,13 @@
+include README.md THIRD_PARTY_NOTICES.md PUBLICATION_SAFETY.md
+prune backend/models
+prune backend/research_images
+prune frontend
+prune assets
+prune Installer
+prune .cache
+prune .venv
+prune .git
+exclude PACKAGING_REPORT.md PUBLICATION_READINESS.md PUBLICATION_MANIFEST.json
+global-exclude *.[pP][tT][hH] *.[pP][tT] *.[cC][kK][pP][tT] *.[sS][aA][fF][eE][tT][eE][nN][sS][oO][rR][sS] *.[oO][nN][nN][xX] *.[hH]5 *.[hH][dD][fF]5 *.[pP][kK][lL] *.[pP][iI][cC][kK][lL][eE] *.[jJ][oO][bB][lL][iI][bB] *.[dD][iI][lL][lL] *.[kK][eE][rR][aA][sS] *.[wW][eE][iI][gG][hH][tT][sS] *.[bB][iI][nN] *.[tT][fF][lL][iI][tT][eE] *.[pP][bB] *.[pP][bB][tT][xX][tT] *.[iI][nN][dD][eE][xX] *.[eE][nN][gG][iI][nN][eE] *.[pP][lL][aA][nN] *.[mM][lL][mM][oO][dD][eE][lL] *.[mM][lL][pP][aA][cC][kK][aA][gG][eE] *.[cC][aA][fF][fF][eE][mM][oO][dD][eE][lL] *.[pP][aA][rR][aA][mM][sS] *.[mM][sS][gG][pP][aA][cC][kK] *.[nN][pP][zZ] *.[nN][pP][yY]
+global-exclude *.data-* .env .env.* *.pem *.key *.p12 *.pfx *.sqlite* *.db *.log *.pyc *.exe *.dll *.png *.jpg *.jpeg *.pdf *.zip *.whl
+global-exclude *.[gG][gG][uU][fF] *.[gG][gG][mM][lL] *.[pP][tT][lL] *.[pP][dD][pP][aA][rR][aA][mM][sS] *.[pP][dD][mM][oO][dD][eE][lL] *.[pP][dD][oO][pP][tT] *.[mM][aA][rR] *.[mM][nN][nN] *.[dD][aA][tT][aA]-*

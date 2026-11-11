@@ -1,0 +1,83 @@
+{
+  "image": "1.jpg",
+  "model": "ResNet34LandmarkUNet",
+  "status": "experimental_unverified_preprocessing",
+  "coordinate_system": "original_image_pixels",
+  "teeth": [
+    {
+      "tooth_id": "T3",
+      "cej_candidates": [
+        {
+          "x": 510,
+          "y": 368,
+          "score": 0.997,
+          "approved": false
+        },
+        {
+          "x": 272,
+          "y": 342,
+          "score": 0.9906,
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 286,
+          "y": 710,
+          "score": 0.9776,
+          "approved": false
+        }
+      ]
+    },
+    {
+      "tooth_id": "T2",
+      "cej_candidates": [
+        {
+          "x": 565,
+          "y": 334,
+          "score": 0.9974,
+          "approved": false
+        },
+        {
+          "x": 517,
+          "y": 367,
+          "score": 0.9833,
+          "approved": false
+        },
+        {
+          "x": 775,
+          "y": 386,
+          "score": 0.9795,
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 650,
+          "y": 711,
+          "score": 0.9978,
+          "approved": false
+        }
+      ]
+    },
+    {
+      "tooth_id": "T1",
+      "cej_candidates": [
+        {
+          "x": 977,
+          "y": 337,
+          "score": 0.9955,
+          "approved": false
+        }
+      ],
+      "apex_candidates": [
+        {
+          "x": 992,
+          "y": 707,
+          "score": 0.2441,
+          "approved": false
+        }
+      ]
+    }
+  ]
+}

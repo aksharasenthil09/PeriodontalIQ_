@@ -1,0 +1,525 @@
+{
+  "case_id": "DENPAR-18",
+  "model": "Pretrained YOLOv8-Pose",
+  "model_source": "Banksylel/Bone-Loss-Keypoint-Detection-Code",
+  "image": "18.jpg",
+  "coordinate_system": "original_image_pixels",
+  "landmark_confidence_threshold": 0.3,
+  "matching_method": "greedy_bbox_iou",
+  "matching_requires_review": true,
+  "clinical_validation": false,
+  "detections": [
+    {
+      "detection_id": "M3_1",
+      "class": "Single Root",
+      "class_confidence": 0.8716,
+      "bbox": [
+        493.55,
+        149.42,
+        629.75,
+        732.12
+      ],
+      "landmarks": [
+        {
+          "index": 0,
+          "name": "CEJ_mesial",
+          "x": 514.46,
+          "y": 327.32,
+          "confidence": 0.9496,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 1,
+          "name": "BoneLevel_mesial",
+          "x": 506.53,
+          "y": 522.05,
+          "confidence": 0.9724,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 2,
+          "name": "RootLevel_mesial",
+          "x": 518.04,
+          "y": 746.32,
+          "confidence": 0.0135,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 3,
+          "name": "CEJ_distal",
+          "x": 605.61,
+          "y": 342.81,
+          "confidence": 0.9602,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 4,
+          "name": "BoneLevel_distal",
+          "x": 591.67,
+          "y": 531.06,
+          "confidence": 0.972,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 5,
+          "name": "RootLevel_distal",
+          "x": 597.79,
+          "y": 682.64,
+          "confidence": 0.0303,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 6,
+          "name": "RootLevel_central",
+          "x": 551.56,
+          "y": 736.29,
+          "confidence": 0.9006,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 7,
+          "name": "Keypoint_7",
+          "x": 626.9,
+          "y": 498.66,
+          "confidence": 0.0252,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 8,
+          "name": "Keypoint_8",
+          "x": 653.63,
+          "y": 492.26,
+          "confidence": 0.0143,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 9,
+          "name": "Keypoint_9",
+          "x": 591.32,
+          "y": 530.32,
+          "confidence": 0.0185,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 10,
+          "name": "Keypoint_10",
+          "x": 580.4,
+          "y": 571.55,
+          "confidence": 0.0052,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        }
+      ],
+      "matched_model1_tooth": "T1",
+      "matching_iou": 0.7916,
+      "tooth_assignment_approved": false
+    },
+    {
+      "detection_id": "M3_2",
+      "class": "Single Root",
+      "class_confidence": 0.8177,
+      "bbox": [
+        362.03,
+        149.19,
+        495.42,
+        745.56
+      ],
+      "landmarks": [
+        {
+          "index": 0,
+          "name": "CEJ_mesial",
+          "x": 383.8,
+          "y": 323.25,
+          "confidence": 0.9298,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 1,
+          "name": "BoneLevel_mesial",
+          "x": 391.55,
+          "y": 490.14,
+          "confidence": 0.9636,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 2,
+          "name": "RootLevel_mesial",
+          "x": 415.29,
+          "y": 707.34,
+          "confidence": 0.0112,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 3,
+          "name": "CEJ_distal",
+          "x": 488.74,
+          "y": 315.15,
+          "confidence": 0.9523,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 4,
+          "name": "BoneLevel_distal",
+          "x": 487.36,
+          "y": 493.85,
+          "confidence": 0.9671,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 5,
+          "name": "RootLevel_distal",
+          "x": 499.93,
+          "y": 648.75,
+          "confidence": 0.03,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 6,
+          "name": "RootLevel_central",
+          "x": 455.9,
+          "y": 712.32,
+          "confidence": 0.9076,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 7,
+          "name": "Keypoint_7",
+          "x": 510.43,
+          "y": 457.37,
+          "confidence": 0.0183,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 8,
+          "name": "Keypoint_8",
+          "x": 524.68,
+          "y": 459.26,
+          "confidence": 0.0098,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 9,
+          "name": "Keypoint_9",
+          "x": 479.81,
+          "y": 503.87,
+          "confidence": 0.0171,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 10,
+          "name": "Keypoint_10",
+          "x": 381.37,
+          "y": 515.2,
+          "confidence": 0.0054,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        }
+      ],
+      "matched_model1_tooth": "T3",
+      "matching_iou": 0.7945,
+      "tooth_assignment_approved": false
+    },
+    {
+      "detection_id": "M3_3",
+      "class": "Single Root",
+      "class_confidence": 0.8083,
+      "bbox": [
+        614.72,
+        181.28,
+        779.58,
+        805.94
+      ],
+      "landmarks": [
+        {
+          "index": 0,
+          "name": "CEJ_mesial",
+          "x": 635.13,
+          "y": 381.45,
+          "confidence": 0.9423,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 1,
+          "name": "BoneLevel_mesial",
+          "x": 631.41,
+          "y": 546.62,
+          "confidence": 0.967,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 2,
+          "name": "RootLevel_mesial",
+          "x": 622.29,
+          "y": 766.05,
+          "confidence": 0.0159,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 3,
+          "name": "CEJ_distal",
+          "x": 780.78,
+          "y": 380.52,
+          "confidence": 0.9565,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 4,
+          "name": "BoneLevel_distal",
+          "x": 767.25,
+          "y": 548.31,
+          "confidence": 0.973,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 5,
+          "name": "RootLevel_distal",
+          "x": 736.16,
+          "y": 699.32,
+          "confidence": 0.0443,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 6,
+          "name": "RootLevel_central",
+          "x": 672.38,
+          "y": 741.92,
+          "confidence": 0.8911,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 7,
+          "name": "Keypoint_7",
+          "x": 732.73,
+          "y": 511.68,
+          "confidence": 0.0292,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 8,
+          "name": "Keypoint_8",
+          "x": 751.02,
+          "y": 524.94,
+          "confidence": 0.0179,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 9,
+          "name": "Keypoint_9",
+          "x": 708.2,
+          "y": 572.58,
+          "confidence": 0.0248,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 10,
+          "name": "Keypoint_10",
+          "x": 616.74,
+          "y": 595.35,
+          "confidence": 0.005,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        }
+      ],
+      "matched_model1_tooth": null,
+      "matching_iou": 0.0,
+      "tooth_assignment_approved": false
+    },
+    {
+      "detection_id": "M3_4",
+      "class": "Single Root",
+      "class_confidence": 0.8028,
+      "bbox": [
+        229.75,
+        179.3,
+        379.66,
+        812.4
+      ],
+      "landmarks": [
+        {
+          "index": 0,
+          "name": "CEJ_mesial",
+          "x": 311.53,
+          "y": 349.76,
+          "confidence": 0.9452,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 1,
+          "name": "BoneLevel_mesial",
+          "x": 331.81,
+          "y": 565.24,
+          "confidence": 0.9739,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 2,
+          "name": "RootLevel_mesial",
+          "x": 371.62,
+          "y": 794.53,
+          "confidence": 0.0037,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 3,
+          "name": "CEJ_distal",
+          "x": 266.0,
+          "y": 370.25,
+          "confidence": 0.9609,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 4,
+          "name": "BoneLevel_distal",
+          "x": 301.47,
+          "y": 582.46,
+          "confidence": 0.9732,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 5,
+          "name": "RootLevel_distal",
+          "x": 414.79,
+          "y": 754.39,
+          "confidence": 0.0101,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 6,
+          "name": "RootLevel_central",
+          "x": 375.79,
+          "y": 819.16,
+          "confidence": 0.9131,
+          "valid": true,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 7,
+          "name": "Keypoint_7",
+          "x": 395.52,
+          "y": 532.2,
+          "confidence": 0.006,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 8,
+          "name": "Keypoint_8",
+          "x": 405.72,
+          "y": 544.42,
+          "confidence": 0.0034,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 9,
+          "name": "Keypoint_9",
+          "x": 371.2,
+          "y": 578.3,
+          "confidence": 0.0059,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        },
+        {
+          "index": 10,
+          "name": "Keypoint_10",
+          "x": 244.64,
+          "y": 582.27,
+          "confidence": 0.0021,
+          "valid": false,
+          "source": "pretrained_model3",
+          "approved": false
+        }
+      ],
+      "matched_model1_tooth": "T2",
+      "matching_iou": 0.6512,
+      "tooth_assignment_approved": false
+    }
+  ],
+  "selected_demo_teeth": [
+    "T2",
+    "T3",
+    "T1"
+  ],
+  "all_landmarks_require_dentist_approval": true,
+  "unmatched_detections_require_review": true,
+  "teeth_requiring_landmark_review": []
+}

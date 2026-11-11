@@ -1,0 +1,41 @@
+{
+  "image": "1.jpg",
+  "image_width": 1168,
+  "image_height": 886,
+  "model": "Mask R-CNN ResNet50-FPN V2",
+  "teeth": [
+    {
+      "tooth_id": "T3",
+      "confidence": 0.9994,
+      "bbox": [
+        238.67,
+        160.48,
+        553.92,
+        749.0
+      ],
+      "mask_file": "T3_mask.png"
+    },
+    {
+      "tooth_id": "T2",
+      "confidence": 0.9995,
+      "bbox": [
+        487.5,
+        155.36,
+        807.79,
+        738.05
+      ],
+      "mask_file": "T2_mask.png"
+    },
+    {
+      "tooth_id": "T1",
+      "confidence": 0.9995,
+      "bbox": [
+        820.41,
+        146.32,
+        1016.42,
+        727.32
+      ],
+      "mask_file": "T1_mask.png"
+    }
+  ]
+}
