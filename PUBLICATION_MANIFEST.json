@@ -274,8 +274,8 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 3422,
-      "sha256": "5a5cf63c62c4444705920acebe9191e8500566c2c9e35d4accd9ee882fa52bb8",
+      "bytes": 3974,
+      "sha256": "e0525049e7a796de8e56681b4433b8469ec2c77ddd63eef051038a9d4449c36c",
       "manual_review": false,
       "publication_status": "SOURCE_CHECKS_PASSED"
     },

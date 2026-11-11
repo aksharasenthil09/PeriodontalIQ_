@@ -158,3 +158,17 @@ dentist_review.json
 *.[mM][aA][rR]
 *.[mM][nN][nN]
 *.[dD][aA][tT][aA]-*
+
+# Exact application-source exceptions; patient records remain excluded.
+!/frontend/src/components/patients/
+/frontend/src/components/patients/*
+!/frontend/src/components/patients/BoneLossResults.tsx
+!/frontend/src/components/patients/PatientPageShell.tsx
+!/frontend/src/components/patients/PatientReports.tsx
+
+# Exact sample-report exceptions; all other PDFs remain excluded.
+!/Reports/Sample case report 1.pdf
+!/Reports/Sample case report 2.pdf
+!/Reports/sample case report 3.pdf
+!/Reports/Sample case report 4.pdf
+!/Reports/Sample case report 5.pdf
