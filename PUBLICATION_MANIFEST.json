@@ -244,7 +244,9 @@
     "frontend/src/data/demo/case_51/predictions.json",
     "frontend/src/data/demo/model1_predictions.json",
     "frontend/src/data/demo/model2_landmark_candidates.json",
-    "Dentist feedback.pdf"
+    "Dentist feedback.pdf",
+    "User guide.pdf",
+    "Technical documentation.pdf"
   ],
   "prospective_release_assets": [
     {
@@ -276,8 +278,8 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 3974,
-      "sha256": "e0525049e7a796de8e56681b4433b8469ec2c77ddd63eef051038a9d4449c36c",
+      "bytes": 4103,
+      "sha256": "cd7ad7d93371256e6c4c24a781c1222e6e3a75b764cbf75a777f8eb6b0766389",
       "manual_review": false,
       "publication_status": "SOURCE_CHECKS_PASSED"
     },
@@ -1955,6 +1957,20 @@
         "evidence_scope": "Qualitative professional feedback, not controlled clinical validation",
         "readme_link": "Dentist%20feedback.pdf"
       }
+    },
+    {
+      "path": "User guide.pdf",
+      "bytes": 852823,
+      "sha256": "8d27efbe30bf7c19e45cbe3aa3eff28f172908d296771b3767a2127cf83eca12",
+      "manual_review": true,
+      "publication_status": "PENDING_UPDATED_DOCUMENT_CONTENT_AND_PUBLICATION_REVIEW"
+    },
+    {
+      "path": "Technical documentation.pdf",
+      "bytes": 660489,
+      "sha256": "9241db19771368253d51ac2dec4036a9b5cd36dd7b2665e46f6c6e09ed1ca714",
+      "manual_review": true,
+      "publication_status": "PENDING_UPDATED_DOCUMENT_CONTENT_AND_PUBLICATION_REVIEW"
     }
   ],
   "refresh_scope": "Targeted dentist feedback README link and README hash refresh; added letter hash, privacy-review finding and pending publication-permission status. Existing reports and other manifest entries retained."

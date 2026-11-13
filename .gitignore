@@ -172,3 +172,7 @@ dentist_review.json
 !/Reports/sample case report 3.pdf
 !/Reports/Sample case report 4.pdf
 !/Reports/Sample case report 5.pdf
+
+# Exact documentation PDF exceptions; all other PDF rules remain unchanged.
+!/User guide.pdf
+!/Technical documentation.pdf
