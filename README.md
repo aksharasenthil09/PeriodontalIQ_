@@ -71,6 +71,11 @@ The results screen calculates measurements **from the approved snapshot**, not f
 
 **Saved Cases and Patient History:** PeriodontalIQ allows dentists to save and reopen previous analyses through the **Review Saved Cases** section. Dentists can search using a patient ID to retrieve radiographs and assessment results recorded at different appointments. This enables them to review historical bone-level measurements and compare findings over time, supporting the monitoring of periodontal health. The application also supports case notes and **Print / Save PDF**.
 
+## Documentation
+
+- [**PeriodontalIQ User Guide**](User%20guide.pdf)
+- [**PeriodontalIQ Technical Documentation**](Technical%20documentation.pdf)
+
 ## How it works
 <div align="center">
 
