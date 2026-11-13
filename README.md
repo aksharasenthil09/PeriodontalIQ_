@@ -18,6 +18,14 @@
 
 ---
 
+## The Problem
+
+I noticed that periodontal bone loss on dental X-rays was often assessed visually. I later learned that this assessment can depend on a dentist's judgement and experience, with interpretations potentially varying between dentists.
+
+This made me wonder whether bone loss could be measured more consistently, particularly when comparing X-rays taken at different appointments. Quantitative measurements could help dentists monitor changes in periodontal bone levels over time and provide additional information when considering treatment options, including tooth preservation and dental implants.
+
+**The problem I wanted to address was how to make periodontal bone-level assessment more quantitative, consistent and useful for monitoring dental health over time.**
+
 ## The idea
 
 PeriodontalIQ is an AI-assisted application developed to assess periodontal bone levels from IOPA dental X-rays. It combines artificial intelligence, image processing, and mathematical measurements to identify dental structures and estimate radiographic bone loss.
