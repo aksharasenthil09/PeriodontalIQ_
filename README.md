@@ -125,6 +125,8 @@ The review particularly highlighted the value of the **human-in-the-loop approac
 
 This feedback was a qualitative review of the prototype, not a controlled clinical validation study. It does not establish diagnostic accuracy, clinical agreement or suitability for treatment decisions.
 
+[**View Dentist Feedback Letter**](Dentist%20feedback.pdf)
+
 ## Engineering decisions
 
 - **Human-in-the-loop by design.** Landmark proposals remain editable; one case-wide approval establishes the coordinates used for downstream measurements.

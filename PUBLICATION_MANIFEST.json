@@ -11,7 +11,8 @@
     "Reconcile saved research-report revisions for reports 2, 4 and 5; this is separate from privacy clearance.",
     "Approve other research/presentation asset redistribution and privacy.",
     "Review the three existing hook dependency warnings without changing behavior.",
-    "Verify the actual remote's tracked files and history."
+    "Verify the actual remote's tracked files and history.",
+    "Confirm permission to publish the signed dentist feedback letter and its institutional identifiers."
   ],
   "ready_source_files": [
     ".gitignore",
@@ -242,7 +243,8 @@
     "frontend/src/data/demo/case_51/model3_predictions.json",
     "frontend/src/data/demo/case_51/predictions.json",
     "frontend/src/data/demo/model1_predictions.json",
-    "frontend/src/data/demo/model2_landmark_candidates.json"
+    "frontend/src/data/demo/model2_landmark_candidates.json",
+    "Dentist feedback.pdf"
   ],
   "prospective_release_assets": [
     {
@@ -316,8 +318,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21665,
-      "sha256": "8fa05f28bbd77ac6be3222ee59b02ed12259820ac401913115dc0bd04529a7cf",
+      "bytes": 21458,
+      "sha256": "8bdde6068944441ea2b7c9781896112d0fa02c244a8cff2be745f7e3c0666a56",
       "manual_review": true,
       "publication_status": "BLOCKED_BY_LINKED_REPORTS"
     },
@@ -1933,7 +1935,27 @@
       "sha256": "ea708279b831429efc300ac0fc769e4236b030adaa7b46d522a37b46b88855a1",
       "manual_review": false,
       "publication_status": "SOURCE_CHECKS_PASSED"
+    },
+    {
+      "path": "Dentist feedback.pdf",
+      "bytes": 810736,
+      "sha256": "458ca62b9fd83a405355fb8e454540107aa11f4c2c6f756b5c2db031ae4dfe55",
+      "manual_review": true,
+      "publication_status": "PRIVACY_REVIEWED_PUBLICATION_PERMISSION_PENDING",
+      "feedback_letter_assessment": {
+        "review_date": "2026-11-13",
+        "privacy_review": "One scanned page visually reviewed; PDF metadata, annotations, fields and attachments inspected. No patient-identifying information or sensitive personal contact details found.",
+        "professional_identifiers_present": [
+          "Reviewer professional name/title",
+          "Signature",
+          "Institutional address, stamp and letterhead",
+          "Project author name and school year"
+        ],
+        "publication_permission": "Permission to reproduce the signed letter and institutional identifiers publicly is not established by this content review; confirm before upload.",
+        "evidence_scope": "Qualitative professional feedback, not controlled clinical validation",
+        "readme_link": "Dentist%20feedback.pdf"
+      }
     }
   ],
-  "refresh_scope": "Targeted documentation/tool/LICENSE hashes and five PDF hash pins only; existing candidate list and prior checks retained; no source scan or installer inspection."
+  "refresh_scope": "Targeted dentist feedback README link and README hash refresh; added letter hash, privacy-review finding and pending publication-permission status. Existing reports and other manifest entries retained."
 }
