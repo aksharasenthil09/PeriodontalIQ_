@@ -313,8 +313,6 @@ ChatGPT (OpenAI) was used as a learning and technical support tool during the de
 
 ## License
 
-Copyright © 2026 Akshara Senthil.
-
 The original PeriodontalIQ source code is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
 Third-party libraries, datasets, radiographs, and other externally sourced materials remain subject to their respective licenses and redistribution restrictions.
