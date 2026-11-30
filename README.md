@@ -134,6 +134,8 @@ PeriodontalIQ was developed with a strong emphasis on **patient privacy, data se
 
 PeriodontalIQ was qualitatively reviewed by a dental professional using **20 anonymized intraoral periapical (IOPA) radiographs**. The dentist reported encouraging performance in tooth identification, CEJ and bone crest detection, and bone-level measurement, while identifying root apex detection as an area for improvement.
 
+As part of the review process, I actively collaborated with dental professionals and students at Sree Balaji Dental College, demonstrated the application's workflow, discussed its measurement outputs and sought feedback to identify areas for further improvement.
+
 The review particularly highlighted the value of the **human-in-the-loop approach**, where dentists can correct AI-generated landmarks before measurements are calculated. The dentist also recognised PeriodontalIQ's potential, with further refinement, as a **teaching and support tool for dental students** learning to assess periodontal bone loss.
 
 This feedback was a qualitative review of the prototype, not a controlled clinical validation study. It does not establish diagnostic accuracy, clinical agreement or suitability for treatment decisions.
