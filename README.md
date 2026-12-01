@@ -38,6 +38,20 @@ Rather than asking a neural network to predict a diagnosis directly, the project
 
 > **Scope:** Research and educational prototype only. PeriodontalIQ has **not** been clinically validated and must not be used as a standalone diagnostic or treatment system.
 
+## Live Application Demo
+
+[▶ Watch / Download PeriodontalIQ Demo (MP4 – 50.4 MB)](Demo/Periodontal%20IQ%20Akshara%20Senthil.mp4)
+
+- Three-screen application workflow
+- AI-assisted tooth segmentation and anatomical landmark detection
+- Human-in-the-loop landmark review and correction
+- Geometric periodontal bone-loss calculation
+- Patient ID search and saved case retrieval
+- PDF report generation
+- Local processing for patient data privacy
+
+> PeriodontalIQ is a research and educational prototype. It has not been clinically validated for diagnostic use.
+
 ## See it in action
 
 ### 01 · Load an IOPA radiograph
