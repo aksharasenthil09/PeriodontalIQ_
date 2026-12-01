@@ -4,13 +4,13 @@
 
 ### AI-assisted periodontal bone-level assessment
 
-**An explainable, dentist-in-the-loop desktop application for dental radiographs**
+An explainable, dentist-in-the-loop desktop application for dental radiographs
 
-![Python](https://img.shields.io/badge/Python-Backend-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![React](https://img.shields.io/badge/React-TypeScript-149ECA?style=flat-square&logo=react&logoColor=white) ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-334155?style=flat-square) ![Status](https://img.shields.io/badge/Status-Research%20Prototype-8B5CF6?style=flat-square)
+<kbd>Python</kbd> <kbd>PyTorch</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Windows 10/11</kbd>
 
-**Developed by Akshara Senthil · Class XII · 2026**
+Research Prototype
 
-*Computer vision · Human-centered AI*
+Developed by Akshara Senthil · Class XII · 2026
 
 [Explore the workflow](#see-it-in-action) · [Model pipeline](#how-it-works) · [Research results](#research-evidence) · [Run locally](#running-periodontaliq)
 
