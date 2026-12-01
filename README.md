@@ -50,7 +50,6 @@ Rather than asking a neural network to predict a diagnosis directly, the project
 - PDF report generation
 - Local processing for patient data privacy
 
-> PeriodontalIQ is a research and educational prototype. It has not been clinically validated for diagnostic use.
 
 ## See it in action
 
