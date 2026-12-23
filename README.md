@@ -131,9 +131,8 @@ The project used the **DenPAR** IOPA radiograph dataset. Historical project reco
 | **Model 1 — Tooth Segmentation** | **95.75% F1** | Validation at IoU ≥ 0.50 and confidence 0.90 |
 | **Model 2 — CEJ & Root Apex Detection** | **69.10% Macro F1** | Optimized sigma-5 candidate; research-stage evaluation |
 | **Model 3 — Bone Crest Detection** | **86.45% PCK@10** | Validation; checkpoint-recorded localization within 10 pixels |
-| **Model 3 — Independent Test** | **85.07% PCK@10** | Separate test-set landmark localization within 10 pixels |
 
-Model 3's **86.45% validation PCK@10** and **85.07% independent test PCK@10** are separate evaluation results. PCK@10 measures the proportion of landmark predictions within 10 pixels of the reference coordinates; it is not a measure of clinical diagnostic accuracy.
+Model 3 achieved **86.45% validation PCK@10**. PCK@10 measures the proportion of landmark predictions within 10 pixels of the reference coordinates; it is not a measure of clinical diagnostic accuracy.
 
 *These results come from different models, checkpoints and evaluation protocols. They are not directly comparable and do not represent overall application accuracy or clinical diagnostic performance.*
 
